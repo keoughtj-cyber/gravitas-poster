@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-28",
+  "day_index": 331,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-086",
+        "practice": "Walk somewhere you would usually drive.",
+        "why": "Walking adds up.",
+        "pillar": "Character",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-11-28-4998cccc.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Walk somewhere you would usually drive.\nWalking adds up.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Walk somewhere you would usually drive.\n\nWalking adds up. One rep is enough.",
+        "facebook": "The practice: Walk somewhere you would usually drive.\n\nWalking adds up.",
+        "tiktok": "Walk somewhere you would usually drive. Walking adds up. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Walk somewhere you would usually drive.\n\nWalking adds up.",
+        "_default": "Walk somewhere you would usually drive.\n\nWalking adds up."
+      },
+      "ig_video": "2026-11-28-ig-f3b68d94.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-086",
+        "practice": "Walk somewhere you would usually drive.",
+        "why": "Walking adds up.",
+        "pillar": "Character",
+        "area": "Fitness and Health"
+      },
+      "story": true,
+      "image": "2026-11-28-story-f3b68d94.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Walk somewhere you would usually drive.\nWalking adds up.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Walk somewhere you would usually drive.\n\nWalking adds up. One rep is enough.",
+        "facebook": "The practice: Walk somewhere you would usually drive.\n\nWalking adds up.",
+        "tiktok": "Walk somewhere you would usually drive. Walking adds up. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Walk somewhere you would usually drive.\n\nWalking adds up.",
+        "_default": "Walk somewhere you would usually drive.\n\nWalking adds up."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "REL-101",
+        "practice": "Share a small worry with someone you trust.",
+        "why": "Shared weight feels lighter.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "tall": true,
+      "image": "2026-11-28-reel-0ad550bb.jpg",
+      "video": "2026-11-28-reel-0ad550bb.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Share a small worry with someone you trust.\nShared weight feels lighter.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Share a small worry with someone you trust.\n\nShared weight feels lighter. One rep is enough.",
+        "facebook": "The practice: Share a small worry with someone you trust.\n\nShared weight feels lighter.",
+        "tiktok": "Share a small worry with someone you trust. Shared weight feels lighter. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Share a small worry with someone you trust.\n\nShared weight feels lighter.",
+        "_default": "Share a small worry with someone you trust.\n\nShared weight feels lighter."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Calm and Mindset",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAL-188",
+        "practice": "Keep one hour this weekend with no plans at all.",
+        "why": "Unplanned time restores you.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-11-28-carousel-cc0a620c.jpg",
+      "images": [
+        "2026-11-28-carousel-cc0a620c.jpg",
+        "2026-11-28-carousel2-cc0a620c.jpg",
+        "2026-11-28-carousel3-cc0a620c.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep one hour this weekend with no plans at all.\nUnplanned time restores you.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Keep one hour this weekend with no plans at all.\n\nUnplanned time restores you. One rep is enough.",
+        "facebook": "The practice: Keep one hour this weekend with no plans at all.\n\nUnplanned time restores you.",
+        "tiktok": "Keep one hour this weekend with no plans at all. Unplanned time restores you. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep one hour this weekend with no plans at all.\n\nUnplanned time restores you.",
+        "_default": "Keep one hour this weekend with no plans at all.\n\nUnplanned time restores you."
+      }
+    }
+  ]
+}
