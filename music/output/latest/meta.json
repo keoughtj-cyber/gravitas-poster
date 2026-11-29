@@ -1,55 +1,55 @@
 {
-  "date": "2026-11-28",
-  "pillar": "Character",
-  "prompt": "epic dark orchestral, 75 BPM, low brass, taiko drums, timpani, cold and serious, vast and heavy, instrumental",
+  "date": "2026-11-29",
+  "pillar": "Respect",
+  "prompt": "dark orchestral drill, 138 BPM, rapid hi-hats, staccato strings, timpani, cold and serious, dark and wide, instrumental",
   "take": 0,
-  "date_seed": 1294945254,
-  "chosen_seed": 1296945260,
-  "second_seed": 1297945263,
+  "date_seed": 1175413975,
+  "chosen_seed": 1178413984,
+  "second_seed": 1177413981,
   "attempts": [
     {
-      "prompt": "epic dark orchestral, 75 BPM, low brass, taiko drums, timpani, cold and serious, vast and heavy, instrumental",
+      "prompt": "dark orchestral drill, 138 BPM, rapid hi-hats, staccato strings, timpani, cold and serious, dark and wide, instrumental",
       "source": "rotation",
       "candidates": [
         {
-          "peak": 0.5324,
-          "rms_dbfs": -18.36,
-          "silent_fraction": 0.0,
-          "clipped_fraction": 1e-05,
-          "loudness_spread_db": 1.25,
-          "score": -1.25,
+          "peak": 0.6331,
+          "rms_dbfs": -20.34,
+          "silent_fraction": 0.007,
+          "clipped_fraction": 0.0,
+          "loudness_spread_db": 2.87,
+          "score": -2.87,
           "rejected": [],
-          "seed": 1294945254
+          "seed": 1175413975
         },
         {
-          "peak": 0.5765,
-          "rms_dbfs": -18.03,
+          "peak": 0.92,
+          "rms_dbfs": -16.3,
+          "silent_fraction": 0.057,
+          "clipped_fraction": 0.0,
+          "loudness_spread_db": 11.04,
+          "score": -11.04,
+          "rejected": [],
+          "seed": 1176413978
+        },
+        {
+          "peak": 0.7319,
+          "rms_dbfs": -17.43,
           "silent_fraction": 0.0,
           "clipped_fraction": 0.0,
-          "loudness_spread_db": 3.08,
-          "score": -3.08,
+          "loudness_spread_db": 1.15,
+          "score": -1.15,
           "rejected": [],
-          "seed": 1295945257
+          "seed": 1177413981
         },
         {
-          "peak": 0.4232,
-          "rms_dbfs": -16.52,
+          "peak": 0.5641,
+          "rms_dbfs": -20.37,
           "silent_fraction": 0.0,
           "clipped_fraction": 0.0,
-          "loudness_spread_db": 0.74,
-          "score": -0.74,
+          "loudness_spread_db": 0.69,
+          "score": -0.69,
           "rejected": [],
-          "seed": 1296945260
-        },
-        {
-          "peak": 0.5124,
-          "rms_dbfs": -18.16,
-          "silent_fraction": 0.0,
-          "clipped_fraction": 1e-05,
-          "loudness_spread_db": 1.21,
-          "score": -1.21,
-          "rejected": [],
-          "seed": 1297945263
+          "seed": 1178413984
         }
       ]
     }
@@ -72,13 +72,13 @@
   "result": {
     "seconds_7s": 7.0,
     "seconds_full": 11.0,
-    "lufs": -13.99,
-    "true_peak_db": -3.57,
+    "lufs": -14.16,
+    "true_peak_db": -1.0,
     "bytes": {
-      "gravitas_2026-11-28_7s.mp3": 169316,
-      "gravitas_2026-11-28_7s.wav": 1234878,
-      "gravitas_2026-11-28_full.wav": 1940478,
-      "gravitas_2026-11-28_7s_b.mp3": 169316
+      "gravitas_2026-11-29_7s.mp3": 169316,
+      "gravitas_2026-11-29_7s.wav": 1234878,
+      "gravitas_2026-11-29_full.wav": 1940478,
+      "gravitas_2026-11-29_7s_b.mp3": 169316
     }
   }
 }
