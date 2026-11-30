@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "day_index": 333,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-063",
+        "practice": "Take on a task outside your comfort zone.",
+        "why": "Comfort zones shrink when ignored.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-11-30-04a6cab1.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "facebook": "The practice: Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "tiktok": "Take on a task outside your comfort zone. Comfort zones shrink when ignored. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "_default": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored."
+      },
+      "ig_video": "2026-11-30-ig-20bf0334.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-063",
+        "practice": "Take on a task outside your comfort zone.",
+        "why": "Comfort zones shrink when ignored.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "story": true,
+      "image": "2026-11-30-story-20bf0334.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "facebook": "The practice: Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "tiktok": "Take on a task outside your comfort zone. Comfort zones shrink when ignored. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored.",
+        "_default": "Take on a task outside your comfort zone.\n\nComfort zones shrink when ignored."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Calm and Mindset",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAL-102",
+        "practice": "Thank someone for something that made your day easier.",
+        "why": "Gratitude lifts both of you.",
+        "pillar": "Character",
+        "area": "Calm and Mindset"
+      },
+      "tall": true,
+      "image": "2026-11-30-reel-7b18ab03.jpg",
+      "video": "2026-11-30-reel-7b18ab03.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Thank someone for something that made your day easier.\n\nGratitude lifts both of you.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Thank someone for something that made your day easier.\n\nGratitude lifts both of you.",
+        "facebook": "The practice: Thank someone for something that made your day easier.\n\nGratitude lifts both of you.",
+        "tiktok": "Thank someone for something that made your day easier. Gratitude lifts both of you. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Thank someone for something that made your day easier.\n\nGratitude lifts both of you.",
+        "_default": "Thank someone for something that made your day easier.\n\nGratitude lifts both of you."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Habits and Discipline",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "HAB-043",
+        "practice": "Write one habit as a plan: after I do this, I will do that.",
+        "why": "Clear plans are easier to follow.",
+        "pillar": "Character",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-11-30-carousel-c9e9a067.jpg",
+      "images": [
+        "2026-11-30-carousel-c9e9a067.jpg",
+        "2026-11-30-carousel2-c9e9a067.jpg",
+        "2026-11-30-carousel3-c9e9a067.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Write one habit as a plan: after I do this, I will do that.\n\nClear plans are easier to follow.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write one habit as a plan: after I do this, I will do that.\n\nClear plans are easier to follow.",
+        "facebook": "The practice: Write one habit as a plan: after I do this, I will do that.\n\nClear plans are easier to follow.",
+        "tiktok": "Write one habit as a plan: after I do this, I will do that. Clear plans are easier to follow. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write one habit as a plan: after I do this, I will do that.\n\nClear plans are easier to follow.",
+        "_default": "Write one habit as a plan: after I do this, I will do that.\n\nClear plans are easier to follow."
+      }
+    }
+  ]
+}
