@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-02",
+  "day_index": 335,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-063",
+        "practice": "Keep your bedroom cool tonight.",
+        "why": "Cooler rooms aid sleep.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-02-48ecfe09.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep your bedroom cool tonight.\nCooler rooms aid sleep.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your bedroom cool tonight.\n\nThat is it. Cooler rooms aid sleep.",
+        "facebook": "The practice: Keep your bedroom cool tonight.\n\nCooler rooms aid sleep.",
+        "tiktok": "Keep your bedroom cool tonight. Cooler rooms aid sleep. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your bedroom cool tonight.\n\nCooler rooms aid sleep.",
+        "_default": "Keep your bedroom cool tonight.\n\nCooler rooms aid sleep."
+      },
+      "ig_video": "2026-12-02-ig-69a9021b.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-063",
+        "practice": "Keep your bedroom cool tonight.",
+        "why": "Cooler rooms aid sleep.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "story": true,
+      "image": "2026-12-02-story-69a9021b.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep your bedroom cool tonight.\nCooler rooms aid sleep.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your bedroom cool tonight.\n\nThat is it. Cooler rooms aid sleep.",
+        "facebook": "The practice: Keep your bedroom cool tonight.\n\nCooler rooms aid sleep.",
+        "tiktok": "Keep your bedroom cool tonight. Cooler rooms aid sleep. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your bedroom cool tonight.\n\nCooler rooms aid sleep.",
+        "_default": "Keep your bedroom cool tonight.\n\nCooler rooms aid sleep."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Habits and Discipline",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "HAB-038",
+        "practice": "Choose the harder option once when the easy one tempts you.",
+        "why": "Every choice is a vote.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline"
+      },
+      "tall": true,
+      "image": "2026-12-02-reel-ba2e7017.jpg",
+      "video": "2026-12-02-reel-ba2e7017.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Choose the harder option once when the easy one tempts you.\nEvery choice is a vote.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Choose the harder option once when the easy one tempts you.\n\nThat is it. Every choice is a vote.",
+        "facebook": "The practice: Choose the harder option once when the easy one tempts you.\n\nEvery choice is a vote.",
+        "tiktok": "Choose the harder option once when the easy one tempts you. Every choice is a vote. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Choose the harder option once when the easy one tempts you.\n\nEvery choice is a vote.",
+        "_default": "Choose the harder option once when the easy one tempts you.\n\nEvery choice is a vote."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-041",
+        "practice": "Keep your workspace tidy at the end of the day.",
+        "why": "A clean start helps tomorrow.",
+        "pillar": "Respect",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-02-carousel-73c58e2d.jpg",
+      "images": [
+        "2026-12-02-carousel-73c58e2d.jpg",
+        "2026-12-02-carousel2-73c58e2d.jpg",
+        "2026-12-02-carousel3-73c58e2d.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep your workspace tidy at the end of the day.\nA clean start helps tomorrow.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your workspace tidy at the end of the day.\n\nThat is it. A clean start helps tomorrow.",
+        "facebook": "The practice: Keep your workspace tidy at the end of the day.\n\nA clean start helps tomorrow.",
+        "tiktok": "Keep your workspace tidy at the end of the day. A clean start helps tomorrow. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your workspace tidy at the end of the day.\n\nA clean start helps tomorrow.",
+        "_default": "Keep your workspace tidy at the end of the day.\n\nA clean start helps tomorrow."
+      }
+    }
+  ]
+}
