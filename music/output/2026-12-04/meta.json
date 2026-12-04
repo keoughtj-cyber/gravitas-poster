@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "pillar": "Character",
+  "prompt": "epic dark orchestral, 85 BPM, low cello, taiko drums, staccato strings, determined and relentless, huge and wide, instrumental",
+  "take": 0,
+  "date_seed": 1920044846,
+  "chosen_seed": 1920044846,
+  "second_seed": 1921044849,
+  "attempts": [
+    {
+      "prompt": "epic dark orchestral, 85 BPM, low cello, taiko drums, staccato strings, determined and relentless, huge and wide, instrumental",
+      "source": "rotation",
+      "candidates": [
+        {
+          "peak": 0.7668,
+          "rms_dbfs": -12.67,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 2e-05,
+          "loudness_spread_db": 1.76,
+          "score": -1.76,
+          "rejected": [],
+          "seed": 1920044846
+        },
+        {
+          "peak": 0.9618,
+          "rms_dbfs": -12.14,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 0.0,
+          "loudness_spread_db": 2.45,
+          "score": -2.45,
+          "rejected": [],
+          "seed": 1921044849
+        },
+        {
+          "peak": 0.7368,
+          "rms_dbfs": -13.54,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 1e-05,
+          "loudness_spread_db": 3.58,
+          "score": -3.58,
+          "rejected": [],
+          "seed": 1922044852
+        },
+        {
+          "peak": 0.8148,
+          "rms_dbfs": -14.44,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 1e-05,
+          "loudness_spread_db": 4.67,
+          "score": -4.67,
+          "rejected": [],
+          "seed": 1923044855
+        }
+      ]
+    }
+  ],
+  "model": "stabilityai/stable-audio-open-small",
+  "settings": {
+    "steps": 8,
+    "cfg_scale": 1.0,
+    "sampler_type": "pingpong",
+    "seconds_total": 11
+  },
+  "post": {
+    "cut_seconds": 7.0,
+    "fade_in": 0.1,
+    "fade_out": 0.8,
+    "target_lufs": -14.0,
+    "true_peak_db": -1.0,
+    "mp3_bitrate": "192k"
+  },
+  "result": {
+    "seconds_7s": 7.0,
+    "seconds_full": 11.0,
+    "lufs": -14.01,
+    "true_peak_db": -3.47,
+    "bytes": {
+      "gravitas_2026-12-04_7s.mp3": 169316,
+      "gravitas_2026-12-04_7s.wav": 1234878,
+      "gravitas_2026-12-04_full.wav": 1940478,
+      "gravitas_2026-12-04_7s_b.mp3": 169316
+    }
+  }
+}
