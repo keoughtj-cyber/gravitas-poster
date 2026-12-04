@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-04",
+  "day_index": 337,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-039",
+        "practice": "Send a message to someone going through a hard time.",
+        "why": "Being thought of helps.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-04-88572a87.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Send a message to someone going through a hard time.\n\nBeing thought of helps.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Send a message to someone going through a hard time.\n\nBeing thought of helps. One rep is enough.",
+        "facebook": "The practice: Send a message to someone going through a hard time.\n\nBeing thought of helps.",
+        "tiktok": "Send a message to someone going through a hard time. Being thought of helps. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Send a message to someone going through a hard time.\n\nBeing thought of helps.",
+        "_default": "Send a message to someone going through a hard time.\n\nBeing thought of helps."
+      },
+      "ig_video": "2026-12-04-ig-f9ef5ccb.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-039",
+        "practice": "Send a message to someone going through a hard time.",
+        "why": "Being thought of helps.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-04-story-f9ef5ccb.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Send a message to someone going through a hard time.\n\nBeing thought of helps.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Send a message to someone going through a hard time.\n\nBeing thought of helps. One rep is enough.",
+        "facebook": "The practice: Send a message to someone going through a hard time.\n\nBeing thought of helps.",
+        "tiktok": "Send a message to someone going through a hard time. Being thought of helps. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Send a message to someone going through a hard time.\n\nBeing thought of helps.",
+        "_default": "Send a message to someone going through a hard time.\n\nBeing thought of helps."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Career and Leadership",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAR-166",
+        "practice": "Admit a gap in your skills and make a plan to close it.",
+        "why": "Honesty fuels growth.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "tall": true,
+      "image": "2026-12-04-reel-3e712927.jpg",
+      "video": "2026-12-04-reel-3e712927.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth. One rep is enough.",
+        "facebook": "The practice: Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.",
+        "tiktok": "Admit a gap in your skills and make a plan to close it. Honesty fuels growth. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.",
+        "_default": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Fitness and Health",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "FIT-031",
+        "practice": "Do a workout outdoors.",
+        "why": "Outdoor training lifts mood.",
+        "pillar": "Confidence",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-04-carousel-4f0eb8dc.jpg",
+      "images": [
+        "2026-12-04-carousel-4f0eb8dc.jpg",
+        "2026-12-04-carousel2-4f0eb8dc.jpg",
+        "2026-12-04-carousel3-4f0eb8dc.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Do a workout outdoors.\n\nOutdoor training lifts mood.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Do a workout outdoors.\n\nOutdoor training lifts mood. One rep is enough.",
+        "facebook": "The practice: Do a workout outdoors.\n\nOutdoor training lifts mood.",
+        "tiktok": "Do a workout outdoors. Outdoor training lifts mood. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Do a workout outdoors.\n\nOutdoor training lifts mood.",
+        "_default": "Do a workout outdoors.\n\nOutdoor training lifts mood."
+      }
+    }
+  ]
+}
