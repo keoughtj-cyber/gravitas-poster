@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-05",
+  "day_index": 338,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-103",
+        "practice": "Set a limit on social media for tonight.",
+        "why": "Less scrolling, more peace.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-05-9c71e66a.jpg",
+      "captions": {
+        "linkedin": "Set a limit on social media for tonight.\n\nThat is the whole assignment. Less scrolling, more peace.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Set a limit on social media for tonight.\n\nThat is it. Less scrolling, more peace.",
+        "facebook": "Set a limit on social media for tonight.\n\nLess scrolling, more peace.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Set a limit on social media for tonight. Less scrolling, more peace. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Set a limit on social media for tonight.\n\nLess scrolling, more peace.",
+        "_default": "Set a limit on social media for tonight.\n\nLess scrolling, more peace."
+      },
+      "ig_video": "2026-12-05-ig-ee1e3c29.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-103",
+        "practice": "Set a limit on social media for tonight.",
+        "why": "Less scrolling, more peace.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-05-story-ee1e3c29.jpg",
+      "captions": {
+        "linkedin": "Set a limit on social media for tonight.\n\nThat is the whole assignment. Less scrolling, more peace.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Set a limit on social media for tonight.\n\nThat is it. Less scrolling, more peace.",
+        "facebook": "Set a limit on social media for tonight.\n\nLess scrolling, more peace.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Set a limit on social media for tonight. Less scrolling, more peace. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Set a limit on social media for tonight.\n\nLess scrolling, more peace.",
+        "_default": "Set a limit on social media for tonight.\n\nLess scrolling, more peace."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Calm and Mindset",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAL-189",
+        "practice": "Walk into the situation you have been rehearsing in your head.",
+        "why": "Real life is often easier.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "tall": true,
+      "image": "2026-12-05-reel-3c2694b8.jpg",
+      "video": "2026-12-05-reel-3c2694b8.mp4",
+      "captions": {
+        "linkedin": "Walk into the situation you have been rehearsing in your head.\n\nThat is the whole assignment. Real life is often easier.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Walk into the situation you have been rehearsing in your head.\n\nThat is it. Real life is often easier.",
+        "facebook": "Walk into the situation you have been rehearsing in your head.\n\nReal life is often easier.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Walk into the situation you have been rehearsing in your head. Real life is often easier. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Walk into the situation you have been rehearsing in your head.\n\nReal life is often easier.",
+        "_default": "Walk into the situation you have been rehearsing in your head.\n\nReal life is often easier."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Habits and Discipline",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "HAB-174",
+        "practice": "Write a goal with a number and a date.",
+        "why": "Clear goals get met.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-12-05-carousel-8d11b29c.jpg",
+      "images": [
+        "2026-12-05-carousel-8d11b29c.jpg",
+        "2026-12-05-carousel2-8d11b29c.jpg",
+        "2026-12-05-carousel3-8d11b29c.jpg"
+      ],
+      "captions": {
+        "linkedin": "Write a goal with a number and a date.\n\nThat is the whole assignment. Clear goals get met.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write a goal with a number and a date.\n\nThat is it. Clear goals get met.",
+        "facebook": "Write a goal with a number and a date.\n\nClear goals get met.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Write a goal with a number and a date. Clear goals get met. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write a goal with a number and a date.\n\nClear goals get met.",
+        "_default": "Write a goal with a number and a date.\n\nClear goals get met."
+      }
+    }
+  ]
+}
