@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-06",
+  "day_index": 339,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-050",
+        "practice": "Look in the mirror and name one thing you like about yourself.",
+        "why": "Self-kindness is a skill.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-06-15dfb674.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Look in the mirror and name one thing you like about yourself.\nSelf-kindness is a skill.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "facebook": "The practice: Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "tiktok": "Look in the mirror and name one thing you like about yourself. Self-kindness is a skill. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "_default": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill."
+      },
+      "ig_video": "2026-12-06-ig-279b3df0.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-050",
+        "practice": "Look in the mirror and name one thing you like about yourself.",
+        "why": "Self-kindness is a skill.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-06-story-279b3df0.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Look in the mirror and name one thing you like about yourself.\nSelf-kindness is a skill.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "facebook": "The practice: Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "tiktok": "Look in the mirror and name one thing you like about yourself. Self-kindness is a skill. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill.",
+        "_default": "Look in the mirror and name one thing you like about yourself.\n\nSelf-kindness is a skill."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Fitness and Health",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "FIT-195",
+        "practice": "Spend a minute rolling your shoulders and neck.",
+        "why": "Small moves release tension.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "tall": true,
+      "image": "2026-12-06-reel-e4e73199.jpg",
+      "video": "2026-12-06-reel-e4e73199.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Spend a minute rolling your shoulders and neck.\nSmall moves release tension.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Spend a minute rolling your shoulders and neck.\n\nSmall moves release tension.",
+        "facebook": "The practice: Spend a minute rolling your shoulders and neck.\n\nSmall moves release tension.",
+        "tiktok": "Spend a minute rolling your shoulders and neck. Small moves release tension. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Spend a minute rolling your shoulders and neck.\n\nSmall moves release tension.",
+        "_default": "Spend a minute rolling your shoulders and neck.\n\nSmall moves release tension."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "REL-130",
+        "practice": "Ask before you borrow and return things on time.",
+        "why": "Care with others' things builds trust.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-06-carousel-f7676188.jpg",
+      "images": [
+        "2026-12-06-carousel-f7676188.jpg",
+        "2026-12-06-carousel2-f7676188.jpg",
+        "2026-12-06-carousel3-f7676188.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Ask before you borrow and return things on time.\nCare with others' things builds trust.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Ask before you borrow and return things on time.\n\nCare with others' things builds trust.",
+        "facebook": "The practice: Ask before you borrow and return things on time.\n\nCare with others' things builds trust.",
+        "tiktok": "Ask before you borrow and return things on time. Care with others' things builds trust. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Ask before you borrow and return things on time.\n\nCare with others' things builds trust.",
+        "_default": "Ask before you borrow and return things on time.\n\nCare with others' things builds trust."
+      }
+    }
+  ]
+}
