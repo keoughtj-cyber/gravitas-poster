@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-08",
+  "day_index": 341,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-073",
+        "practice": "Repeat back what you heard before you answer.",
+        "why": "Reflecting shows you listened.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-08-75234238.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Repeat back what you heard before you answer.\n\nReflecting shows you listened.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Repeat back what you heard before you answer.\n\nThat is it. Reflecting shows you listened.",
+        "facebook": "The practice: Repeat back what you heard before you answer.\n\nReflecting shows you listened.",
+        "tiktok": "Repeat back what you heard before you answer. Reflecting shows you listened. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Repeat back what you heard before you answer.\n\nReflecting shows you listened.",
+        "_default": "Repeat back what you heard before you answer.\n\nReflecting shows you listened."
+      },
+      "ig_video": "2026-12-08-ig-8b2bad5d.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-073",
+        "practice": "Repeat back what you heard before you answer.",
+        "why": "Reflecting shows you listened.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-08-story-8b2bad5d.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Repeat back what you heard before you answer.\n\nReflecting shows you listened.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Repeat back what you heard before you answer.\n\nThat is it. Reflecting shows you listened.",
+        "facebook": "The practice: Repeat back what you heard before you answer.\n\nReflecting shows you listened.",
+        "tiktok": "Repeat back what you heard before you answer. Reflecting shows you listened. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Repeat back what you heard before you answer.\n\nReflecting shows you listened.",
+        "_default": "Repeat back what you heard before you answer.\n\nReflecting shows you listened."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "REL-045",
+        "practice": "Give someone the benefit of the doubt once.",
+        "why": "Most people mean better than it seems.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "tall": true,
+      "image": "2026-12-08-reel-a945a593.jpg",
+      "video": "2026-12-08-reel-a945a593.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Give someone the benefit of the doubt once.\n\nMost people mean better than it seems.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Give someone the benefit of the doubt once.\n\nThat is it. Most people mean better than it seems.",
+        "facebook": "The practice: Give someone the benefit of the doubt once.\n\nMost people mean better than it seems.",
+        "tiktok": "Give someone the benefit of the doubt once. Most people mean better than it seems. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Give someone the benefit of the doubt once.\n\nMost people mean better than it seems.",
+        "_default": "Give someone the benefit of the doubt once.\n\nMost people mean better than it seems."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Calm and Mindset",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAL-137",
+        "practice": "Write down one fear and one fact that challenges it.",
+        "why": "Facts loosen fear.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-08-carousel-a65f3b42.jpg",
+      "images": [
+        "2026-12-08-carousel-a65f3b42.jpg",
+        "2026-12-08-carousel2-a65f3b42.jpg",
+        "2026-12-08-carousel3-a65f3b42.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Write down one fear and one fact that challenges it.\n\nFacts loosen fear.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write down one fear and one fact that challenges it.\n\nThat is it. Facts loosen fear.",
+        "facebook": "The practice: Write down one fear and one fact that challenges it.\n\nFacts loosen fear.",
+        "tiktok": "Write down one fear and one fact that challenges it. Facts loosen fear. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write down one fear and one fact that challenges it.\n\nFacts loosen fear.",
+        "_default": "Write down one fear and one fact that challenges it.\n\nFacts loosen fear."
+      }
+    }
+  ]
+}
