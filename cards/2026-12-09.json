@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-09",
+  "day_index": 342,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-006",
+        "practice": "Volunteer to lead one small part of a project.",
+        "why": "Leading starts small.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-09-ae34361f.jpg",
+      "captions": {
+        "linkedin": "Volunteer to lead one small part of a project.\n\nThat is the whole assignment. Leading starts small.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Volunteer to lead one small part of a project.\n\nLeading starts small.",
+        "facebook": "Volunteer to lead one small part of a project.\n\nLeading starts small.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Volunteer to lead one small part of a project. Leading starts small. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Volunteer to lead one small part of a project.\n\nLeading starts small.",
+        "_default": "Volunteer to lead one small part of a project.\n\nLeading starts small."
+      },
+      "ig_video": "2026-12-09-ig-f5ed26cd.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-006",
+        "practice": "Volunteer to lead one small part of a project.",
+        "why": "Leading starts small.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "story": true,
+      "image": "2026-12-09-story-f5ed26cd.jpg",
+      "captions": {
+        "linkedin": "Volunteer to lead one small part of a project.\n\nThat is the whole assignment. Leading starts small.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Volunteer to lead one small part of a project.\n\nLeading starts small.",
+        "facebook": "Volunteer to lead one small part of a project.\n\nLeading starts small.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Volunteer to lead one small part of a project. Leading starts small. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Volunteer to lead one small part of a project.\n\nLeading starts small.",
+        "_default": "Volunteer to lead one small part of a project.\n\nLeading starts small."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Career and Leadership",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAR-087",
+        "practice": "Pitch yourself for a project you want to join.",
+        "why": "Interest is a strong signal.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "tall": true,
+      "image": "2026-12-09-reel-a8272f8c.jpg",
+      "video": "2026-12-09-reel-a8272f8c.mp4",
+      "captions": {
+        "linkedin": "Pitch yourself for a project you want to join.\n\nThat is the whole assignment. Interest is a strong signal.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Pitch yourself for a project you want to join.\n\nInterest is a strong signal.",
+        "facebook": "Pitch yourself for a project you want to join.\n\nInterest is a strong signal.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Pitch yourself for a project you want to join. Interest is a strong signal. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Pitch yourself for a project you want to join.\n\nInterest is a strong signal.",
+        "_default": "Pitch yourself for a project you want to join.\n\nInterest is a strong signal."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Fitness and Health",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "FIT-168",
+        "practice": "Keep a regular wake time even on weekends.",
+        "why": "Steady wake times steady sleep.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-09-carousel-1088eb6a.jpg",
+      "images": [
+        "2026-12-09-carousel-1088eb6a.jpg",
+        "2026-12-09-carousel2-1088eb6a.jpg",
+        "2026-12-09-carousel3-1088eb6a.jpg"
+      ],
+      "captions": {
+        "linkedin": "Keep a regular wake time even on weekends.\n\nThat is the whole assignment. Steady wake times steady sleep.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep a regular wake time even on weekends.\n\nSteady wake times steady sleep.",
+        "facebook": "Keep a regular wake time even on weekends.\n\nSteady wake times steady sleep.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Keep a regular wake time even on weekends. Steady wake times steady sleep. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep a regular wake time even on weekends.\n\nSteady wake times steady sleep.",
+        "_default": "Keep a regular wake time even on weekends.\n\nSteady wake times steady sleep."
+      }
+    }
+  ]
+}
