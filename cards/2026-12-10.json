@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-10",
+  "day_index": 343,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-037",
+        "practice": "Prepare an agenda for your next meeting.",
+        "why": "Agendas make meetings work.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-10-51c2f71b.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Prepare an agenda for your next meeting.\nAgendas make meetings work.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Prepare an agenda for your next meeting.\n\nAgendas make meetings work. One rep is enough.",
+        "facebook": "The practice: Prepare an agenda for your next meeting.\n\nAgendas make meetings work.",
+        "tiktok": "Prepare an agenda for your next meeting. Agendas make meetings work. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Prepare an agenda for your next meeting.\n\nAgendas make meetings work.",
+        "_default": "Prepare an agenda for your next meeting.\n\nAgendas make meetings work."
+      },
+      "ig_video": "2026-12-10-ig-06b1a72a.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-037",
+        "practice": "Prepare an agenda for your next meeting.",
+        "why": "Agendas make meetings work.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "story": true,
+      "image": "2026-12-10-story-06b1a72a.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Prepare an agenda for your next meeting.\nAgendas make meetings work.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Prepare an agenda for your next meeting.\n\nAgendas make meetings work. One rep is enough.",
+        "facebook": "The practice: Prepare an agenda for your next meeting.\n\nAgendas make meetings work.",
+        "tiktok": "Prepare an agenda for your next meeting. Agendas make meetings work. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Prepare an agenda for your next meeting.\n\nAgendas make meetings work.",
+        "_default": "Prepare an agenda for your next meeting.\n\nAgendas make meetings work."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Calm and Mindset",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAL-112",
+        "practice": "Spend one evening this week fully unplugged.",
+        "why": "Unplugged time restores calm.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "tall": true,
+      "image": "2026-12-10-reel-50449837.jpg",
+      "video": "2026-12-10-reel-50449837.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Spend one evening this week fully unplugged.\nUnplugged time restores calm.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Spend one evening this week fully unplugged.\n\nUnplugged time restores calm. One rep is enough.",
+        "facebook": "The practice: Spend one evening this week fully unplugged.\n\nUnplugged time restores calm.",
+        "tiktok": "Spend one evening this week fully unplugged. Unplugged time restores calm. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Spend one evening this week fully unplugged.\n\nUnplugged time restores calm.",
+        "_default": "Spend one evening this week fully unplugged.\n\nUnplugged time restores calm."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Habits and Discipline",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "HAB-108",
+        "practice": "Keep your phone on do not disturb for your first hour.",
+        "why": "Your morning belongs to you.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-12-10-carousel-34010672.jpg",
+      "images": [
+        "2026-12-10-carousel-34010672.jpg",
+        "2026-12-10-carousel2-34010672.jpg",
+        "2026-12-10-carousel3-34010672.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep your phone on do not disturb for your first hour.\nYour morning belongs to you.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Keep your phone on do not disturb for your first hour.\n\nYour morning belongs to you. One rep is enough.",
+        "facebook": "The practice: Keep your phone on do not disturb for your first hour.\n\nYour morning belongs to you.",
+        "tiktok": "Keep your phone on do not disturb for your first hour. Your morning belongs to you. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your phone on do not disturb for your first hour.\n\nYour morning belongs to you.",
+        "_default": "Keep your phone on do not disturb for your first hour.\n\nYour morning belongs to you."
+      }
+    }
+  ]
+}
