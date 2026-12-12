@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-11",
+  "day_index": 344,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-154",
+        "practice": "Give everything on your desk a set place.",
+        "why": "Order saves time.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-12-11-47948d54.jpg",
+      "captions": {
+        "linkedin": "Give everything on your desk a set place.\n\nOrder saves time.\n\nIn GRAVITAS, every practice you finish adds weight to your Stone. It starts as a pebble and, over months of small, steady work, turns rough, shaped, veined, crystal, and finally layered. Nothing about it is loud. It is simply proof that you showed up.\n\nOne practice a day.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Give everything on your desk a set place.\n\nThat is it. Order saves time.",
+        "facebook": "Give everything on your desk a set place.\n\nOrder saves time.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Give everything on your desk a set place. Order saves time. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Give everything on your desk a set place.\n\nOrder saves time.",
+        "_default": "Give everything on your desk a set place.\n\nOrder saves time."
+      },
+      "ig_video": "2026-12-11-ig-ba9b150b.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-154",
+        "practice": "Give everything on your desk a set place.",
+        "why": "Order saves time.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "story": true,
+      "image": "2026-12-11-story-ba9b150b.jpg",
+      "captions": {
+        "linkedin": "Give everything on your desk a set place.\n\nOrder saves time.\n\nIn GRAVITAS, every practice you finish adds weight to your Stone. It starts as a pebble and, over months of small, steady work, turns rough, shaped, veined, crystal, and finally layered. Nothing about it is loud. It is simply proof that you showed up.\n\nOne practice a day.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Give everything on your desk a set place.\n\nThat is it. Order saves time.",
+        "facebook": "Give everything on your desk a set place.\n\nOrder saves time.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Give everything on your desk a set place. Order saves time. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Give everything on your desk a set place.\n\nOrder saves time.",
+        "_default": "Give everything on your desk a set place.\n\nOrder saves time."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Fitness and Health",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "FIT-065",
+        "practice": "Stand while you work for part of the day.",
+        "why": "Less sitting helps your body.",
+        "pillar": "Character",
+        "area": "Fitness and Health"
+      },
+      "tall": true,
+      "image": "2026-12-11-reel-1b689274.jpg",
+      "video": "2026-12-11-reel-1b689274.mp4",
+      "captions": {
+        "linkedin": "Stand while you work for part of the day.\n\nLess sitting helps your body.\n\nIn GRAVITAS, every practice you finish adds weight to your Stone. It starts as a pebble and, over months of small, steady work, turns rough, shaped, veined, crystal, and finally layered. Nothing about it is loud. It is simply proof that you showed up.\n\nOne practice a day.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Stand while you work for part of the day.\n\nThat is it. Less sitting helps your body.",
+        "facebook": "Stand while you work for part of the day.\n\nLess sitting helps your body.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Stand while you work for part of the day. Less sitting helps your body. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Stand while you work for part of the day.\n\nLess sitting helps your body.",
+        "_default": "Stand while you work for part of the day.\n\nLess sitting helps your body."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "REL-144",
+        "practice": "Offer to help a friend move, build, or carry something.",
+        "why": "Physical help means a lot.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-11-carousel-4923fd7c.jpg",
+      "images": [
+        "2026-12-11-carousel-4923fd7c.jpg",
+        "2026-12-11-carousel2-4923fd7c.jpg",
+        "2026-12-11-carousel3-4923fd7c.jpg"
+      ],
+      "captions": {
+        "linkedin": "Offer to help a friend move, build, or carry something.\n\nPhysical help means a lot.\n\nIn GRAVITAS, every practice you finish adds weight to your Stone. It starts as a pebble and, over months of small, steady work, turns rough, shaped, veined, crystal, and finally layered. Nothing about it is loud. It is simply proof that you showed up.\n\nOne practice a day.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Offer to help a friend move, build, or carry something.\n\nThat is it. Physical help means a lot.",
+        "facebook": "Offer to help a friend move, build, or carry something.\n\nPhysical help means a lot.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Offer to help a friend move, build, or carry something. Physical help means a lot. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Offer to help a friend move, build, or carry something.\n\nPhysical help means a lot.",
+        "_default": "Offer to help a friend move, build, or carry something.\n\nPhysical help means a lot."
+      }
+    }
+  ]
+}
