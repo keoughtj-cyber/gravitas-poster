@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-12",
+  "day_index": 345,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-187",
+        "practice": "Do intervals: three minutes hard, three minutes easy, four times.",
+        "why": "Intervals raise your engine.",
+        "pillar": "Confidence",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-12-b7312934.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "facebook": "The practice: Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "tiktok": "Do intervals: three minutes hard, three minutes easy, four times. Intervals raise your engine. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "_default": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine."
+      },
+      "ig_video": "2026-12-12-ig-81ad90a0.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "FIT-187",
+        "practice": "Do intervals: three minutes hard, three minutes easy, four times.",
+        "why": "Intervals raise your engine.",
+        "pillar": "Confidence",
+        "area": "Fitness and Health"
+      },
+      "story": true,
+      "image": "2026-12-12-story-81ad90a0.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "facebook": "The practice: Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "tiktok": "Do intervals: three minutes hard, three minutes easy, four times. Intervals raise your engine. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine.",
+        "_default": "Do intervals: three minutes hard, three minutes easy, four times.\n\nIntervals raise your engine."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Habits and Discipline",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "HAB-139",
+        "practice": "Put the phone face down and leave it for one hour.",
+        "why": "Attention is a habit too.",
+        "pillar": "Character",
+        "area": "Habits and Discipline"
+      },
+      "tall": true,
+      "image": "2026-12-12-reel-ec19de21.jpg",
+      "video": "2026-12-12-reel-ec19de21.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Put the phone face down and leave it for one hour.\n\nAttention is a habit too.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Put the phone face down and leave it for one hour.\n\nAttention is a habit too.",
+        "facebook": "The practice: Put the phone face down and leave it for one hour.\n\nAttention is a habit too.",
+        "tiktok": "Put the phone face down and leave it for one hour. Attention is a habit too. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Put the phone face down and leave it for one hour.\n\nAttention is a habit too.",
+        "_default": "Put the phone face down and leave it for one hour.\n\nAttention is a habit too."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-075",
+        "practice": "Ask a skilled coworker how they approach their work.",
+        "why": "Learning from peers is fast.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-12-carousel-0b259cce.jpg",
+      "images": [
+        "2026-12-12-carousel-0b259cce.jpg",
+        "2026-12-12-carousel2-0b259cce.jpg",
+        "2026-12-12-carousel3-0b259cce.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Ask a skilled coworker how they approach their work.\n\nLearning from peers is fast.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Ask a skilled coworker how they approach their work.\n\nLearning from peers is fast.",
+        "facebook": "The practice: Ask a skilled coworker how they approach their work.\n\nLearning from peers is fast.",
+        "tiktok": "Ask a skilled coworker how they approach their work. Learning from peers is fast. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Ask a skilled coworker how they approach their work.\n\nLearning from peers is fast.",
+        "_default": "Ask a skilled coworker how they approach their work.\n\nLearning from peers is fast."
+      }
+    }
+  ]
+}
