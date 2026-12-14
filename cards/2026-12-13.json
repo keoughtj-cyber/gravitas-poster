@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-13",
+  "day_index": 346,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-166",
+        "practice": "Admit a gap in your skills and make a plan to close it.",
+        "why": "Honesty fuels growth.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-13-a9739951.jpg",
+      "captions": {
+        "linkedin": "Admit a gap in your skills and make a plan to close it.\n\nThat is the whole assignment. Honesty fuels growth.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth. One rep is enough.",
+        "facebook": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Admit a gap in your skills and make a plan to close it. Honesty fuels growth. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.",
+        "_default": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth."
+      },
+      "ig_video": "2026-12-13-ig-14b86b58.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAR-166",
+        "practice": "Admit a gap in your skills and make a plan to close it.",
+        "why": "Honesty fuels growth.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "story": true,
+      "image": "2026-12-13-story-14b86b58.jpg",
+      "captions": {
+        "linkedin": "Admit a gap in your skills and make a plan to close it.\n\nThat is the whole assignment. Honesty fuels growth.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth. One rep is enough.",
+        "facebook": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Admit a gap in your skills and make a plan to close it. Honesty fuels growth. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth.",
+        "_default": "Admit a gap in your skills and make a plan to close it.\n\nHonesty fuels growth."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "REL-074",
+        "practice": "Invite someone new into your usual group.",
+        "why": "Including others widens your world.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "tall": true,
+      "image": "2026-12-13-reel-c1cab5e6.jpg",
+      "video": "2026-12-13-reel-c1cab5e6.mp4",
+      "captions": {
+        "linkedin": "Invite someone new into your usual group.\n\nThat is the whole assignment. Including others widens your world.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Invite someone new into your usual group.\n\nIncluding others widens your world. One rep is enough.",
+        "facebook": "Invite someone new into your usual group.\n\nIncluding others widens your world.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Invite someone new into your usual group. Including others widens your world. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Invite someone new into your usual group.\n\nIncluding others widens your world.",
+        "_default": "Invite someone new into your usual group.\n\nIncluding others widens your world."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Calm and Mindset",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAL-010",
+        "practice": "Turn off the news for one full day.",
+        "why": "Less noise, more peace.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-13-carousel-c373f005.jpg",
+      "images": [
+        "2026-12-13-carousel-c373f005.jpg",
+        "2026-12-13-carousel2-c373f005.jpg",
+        "2026-12-13-carousel3-c373f005.jpg"
+      ],
+      "captions": {
+        "linkedin": "Turn off the news for one full day.\n\nThat is the whole assignment. Less noise, more peace.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Turn off the news for one full day.\n\nLess noise, more peace. One rep is enough.",
+        "facebook": "Turn off the news for one full day.\n\nLess noise, more peace.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Turn off the news for one full day. Less noise, more peace. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Turn off the news for one full day.\n\nLess noise, more peace.",
+        "_default": "Turn off the news for one full day.\n\nLess noise, more peace."
+      }
+    }
+  ]
+}
