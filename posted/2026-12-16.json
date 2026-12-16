@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-16",
+  "results": {
+    "instagram": {
+      "channel": "gravitas_ccr",
+      "post_id": "6b22e656c1701d6494a0e0ab",
+      "due_at": "2026-12-16T19:38:21.000Z"
+    },
+    "story:instagram": {
+      "channel": "gravitas_ccr",
+      "post_id": "6b22e65773b7df8d08950638",
+      "due_at": "2026-12-16T19:38:23.000Z"
+    },
+    "reel:instagram": {
+      "channel": "gravitas_ccr",
+      "post_id": "6b22e65a3cd13139e9c889be",
+      "due_at": "2026-12-17T00:00:00.000Z"
+    },
+    "carousel:instagram": {
+      "channel": "gravitas_ccr",
+      "post_id": "6b22e65bc1701d6494a0e342",
+      "due_at": "2026-12-16T19:38:27.000Z"
+    }
+  }
+}
