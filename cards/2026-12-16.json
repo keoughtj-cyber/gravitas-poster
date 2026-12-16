@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-16",
+  "day_index": 349,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-190",
+        "practice": "Replay a tense moment from the view of the other person.",
+        "why": "Their view softens yours.",
+        "pillar": "Character",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-16-345d640e.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Replay a tense moment from the view of the other person.\n\nTheir view softens yours.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Replay a tense moment from the view of the other person.\n\nTheir view softens yours. One rep is enough.",
+        "facebook": "The practice: Replay a tense moment from the view of the other person.\n\nTheir view softens yours.",
+        "tiktok": "Replay a tense moment from the view of the other person. Their view softens yours. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Replay a tense moment from the view of the other person.\n\nTheir view softens yours.",
+        "_default": "Replay a tense moment from the view of the other person.\n\nTheir view softens yours."
+      },
+      "ig_video": "2026-12-16-ig-c6dc067d.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-190",
+        "practice": "Replay a tense moment from the view of the other person.",
+        "why": "Their view softens yours.",
+        "pillar": "Character",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-16-story-c6dc067d.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Replay a tense moment from the view of the other person.\n\nTheir view softens yours.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Replay a tense moment from the view of the other person.\n\nTheir view softens yours. One rep is enough.",
+        "facebook": "The practice: Replay a tense moment from the view of the other person.\n\nTheir view softens yours.",
+        "tiktok": "Replay a tense moment from the view of the other person. Their view softens yours. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Replay a tense moment from the view of the other person.\n\nTheir view softens yours.",
+        "_default": "Replay a tense moment from the view of the other person.\n\nTheir view softens yours."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Fitness and Health",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "FIT-013",
+        "practice": "Carry something heavy for a short walk.",
+        "why": "Carries build grip and core.",
+        "pillar": "Confidence",
+        "area": "Fitness and Health"
+      },
+      "tall": true,
+      "image": "2026-12-16-reel-5cdd6891.jpg",
+      "video": "2026-12-16-reel-5cdd6891.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Carry something heavy for a short walk.\n\nCarries build grip and core.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Carry something heavy for a short walk.\n\nCarries build grip and core. One rep is enough.",
+        "facebook": "The practice: Carry something heavy for a short walk.\n\nCarries build grip and core.",
+        "tiktok": "Carry something heavy for a short walk. Carries build grip and core. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Carry something heavy for a short walk.\n\nCarries build grip and core.",
+        "_default": "Carry something heavy for a short walk.\n\nCarries build grip and core."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "REL-038",
+        "practice": "Speak up when a friend says something unkind about someone.",
+        "why": "Silence can sound like agreement.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-16-carousel-7c124fa4.jpg",
+      "images": [
+        "2026-12-16-carousel-7c124fa4.jpg",
+        "2026-12-16-carousel2-7c124fa4.jpg",
+        "2026-12-16-carousel3-7c124fa4.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Speak up when a friend says something unkind about someone.\n\nSilence can sound like agreement.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Speak up when a friend says something unkind about someone.\n\nSilence can sound like agreement. One rep is enough.",
+        "facebook": "The practice: Speak up when a friend says something unkind about someone.\n\nSilence can sound like agreement.",
+        "tiktok": "Speak up when a friend says something unkind about someone. Silence can sound like agreement. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Speak up when a friend says something unkind about someone.\n\nSilence can sound like agreement.",
+        "_default": "Speak up when a friend says something unkind about someone.\n\nSilence can sound like agreement."
+      }
+    }
+  ]
+}
