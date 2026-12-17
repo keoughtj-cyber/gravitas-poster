@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-17",
+  "day_index": 350,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-141",
+        "practice": "Keep your bedroom cool, dark, and quiet tonight.",
+        "why": "Good sleep starts with the room.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-12-17-fcfd90a1.jpg",
+      "captions": {
+        "linkedin": "Keep your bedroom cool, dark, and quiet tonight.\n\nThat is the whole assignment. Good sleep starts with the room.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your bedroom cool, dark, and quiet tonight.\n\nThat is it. Good sleep starts with the room.",
+        "facebook": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Keep your bedroom cool, dark, and quiet tonight. Good sleep starts with the room. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room.",
+        "_default": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room."
+      },
+      "ig_video": "2026-12-17-ig-76bc2fc1.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-141",
+        "practice": "Keep your bedroom cool, dark, and quiet tonight.",
+        "why": "Good sleep starts with the room.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "story": true,
+      "image": "2026-12-17-story-76bc2fc1.jpg",
+      "captions": {
+        "linkedin": "Keep your bedroom cool, dark, and quiet tonight.\n\nThat is the whole assignment. Good sleep starts with the room.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your bedroom cool, dark, and quiet tonight.\n\nThat is it. Good sleep starts with the room.",
+        "facebook": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Keep your bedroom cool, dark, and quiet tonight. Good sleep starts with the room. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room.",
+        "_default": "Keep your bedroom cool, dark, and quiet tonight.\n\nGood sleep starts with the room."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Habits and Discipline",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "HAB-120",
+        "practice": "Commit to one habit for 66 days and mark the start date.",
+        "why": "Habits take weeks to settle in.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline"
+      },
+      "tall": true,
+      "image": "2026-12-17-reel-7f714fc9.jpg",
+      "video": "2026-12-17-reel-7f714fc9.mp4",
+      "captions": {
+        "linkedin": "Commit to one habit for 66 days and mark the start date.\n\nThat is the whole assignment. Habits take weeks to settle in.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Commit to one habit for 66 days and mark the start date.\n\nThat is it. Habits take weeks to settle in.",
+        "facebook": "Commit to one habit for 66 days and mark the start date.\n\nHabits take weeks to settle in.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Commit to one habit for 66 days and mark the start date. Habits take weeks to settle in. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Commit to one habit for 66 days and mark the start date.\n\nHabits take weeks to settle in.",
+        "_default": "Commit to one habit for 66 days and mark the start date.\n\nHabits take weeks to settle in."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-023",
+        "practice": "Leave work on time at least once this week.",
+        "why": "Your life outside work matters.",
+        "pillar": "Respect",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-17-carousel-328acb04.jpg",
+      "images": [
+        "2026-12-17-carousel-328acb04.jpg",
+        "2026-12-17-carousel2-328acb04.jpg",
+        "2026-12-17-carousel3-328acb04.jpg"
+      ],
+      "captions": {
+        "linkedin": "Leave work on time at least once this week.\n\nThat is the whole assignment. Your life outside work matters.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Leave work on time at least once this week.\n\nThat is it. Your life outside work matters.",
+        "facebook": "Leave work on time at least once this week.\n\nYour life outside work matters.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Leave work on time at least once this week. Your life outside work matters. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Leave work on time at least once this week.\n\nYour life outside work matters.",
+        "_default": "Leave work on time at least once this week.\n\nYour life outside work matters."
+      }
+    }
+  ]
+}
