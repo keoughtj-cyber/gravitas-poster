@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-18",
+  "day_index": 351,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-017",
+        "practice": "Say yes to one small thing that makes you uneasy.",
+        "why": "Courage builds through small steps.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-18-0521a4c2.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Say yes to one small thing that makes you uneasy.\nCourage builds through small steps.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "facebook": "The practice: Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "tiktok": "Say yes to one small thing that makes you uneasy. Courage builds through small steps. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "_default": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps."
+      },
+      "ig_video": "2026-12-18-ig-8e3d91b9.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-017",
+        "practice": "Say yes to one small thing that makes you uneasy.",
+        "why": "Courage builds through small steps.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-18-story-8e3d91b9.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Say yes to one small thing that makes you uneasy.\nCourage builds through small steps.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "facebook": "The practice: Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "tiktok": "Say yes to one small thing that makes you uneasy. Courage builds through small steps. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps.",
+        "_default": "Say yes to one small thing that makes you uneasy.\n\nCourage builds through small steps."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "REL-175",
+        "practice": "Ask for a moment before you answer an upsetting message.",
+        "why": "Time makes better replies.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "tall": true,
+      "image": "2026-12-18-reel-a3d6b7f1.jpg",
+      "video": "2026-12-18-reel-a3d6b7f1.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Ask for a moment before you answer an upsetting message.\nTime makes better replies.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Ask for a moment before you answer an upsetting message.\n\nTime makes better replies.",
+        "facebook": "The practice: Ask for a moment before you answer an upsetting message.\n\nTime makes better replies.",
+        "tiktok": "Ask for a moment before you answer an upsetting message. Time makes better replies. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Ask for a moment before you answer an upsetting message.\n\nTime makes better replies.",
+        "_default": "Ask for a moment before you answer an upsetting message.\n\nTime makes better replies."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Fitness and Health",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "FIT-123",
+        "practice": "Book a dental cleaning if it has been a while.",
+        "why": "Teeth affect whole-body health.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-18-carousel-1dbfee3a.jpg",
+      "images": [
+        "2026-12-18-carousel-1dbfee3a.jpg",
+        "2026-12-18-carousel2-1dbfee3a.jpg",
+        "2026-12-18-carousel3-1dbfee3a.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Book a dental cleaning if it has been a while.\nTeeth affect whole-body health.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Book a dental cleaning if it has been a while.\n\nTeeth affect whole-body health.",
+        "facebook": "The practice: Book a dental cleaning if it has been a while.\n\nTeeth affect whole-body health.",
+        "tiktok": "Book a dental cleaning if it has been a while. Teeth affect whole-body health. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Book a dental cleaning if it has been a while.\n\nTeeth affect whole-body health.",
+        "_default": "Book a dental cleaning if it has been a while.\n\nTeeth affect whole-body health."
+      }
+    }
+  ]
+}
