@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-20",
+  "day_index": 353,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-076",
+        "practice": "End a conversation politely when you need to go.",
+        "why": "Honest exits beat half attention.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-20-08207de2.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: End a conversation politely when you need to go.\n\nHonest exits beat half attention.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "End a conversation politely when you need to go.\n\nThat is it. Honest exits beat half attention.",
+        "facebook": "The practice: End a conversation politely when you need to go.\n\nHonest exits beat half attention.",
+        "tiktok": "End a conversation politely when you need to go. Honest exits beat half attention. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "End a conversation politely when you need to go.\n\nHonest exits beat half attention.",
+        "_default": "End a conversation politely when you need to go.\n\nHonest exits beat half attention."
+      },
+      "ig_video": "2026-12-20-ig-22537142.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-076",
+        "practice": "End a conversation politely when you need to go.",
+        "why": "Honest exits beat half attention.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-20-story-22537142.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: End a conversation politely when you need to go.\n\nHonest exits beat half attention.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "End a conversation politely when you need to go.\n\nThat is it. Honest exits beat half attention.",
+        "facebook": "The practice: End a conversation politely when you need to go.\n\nHonest exits beat half attention.",
+        "tiktok": "End a conversation politely when you need to go. Honest exits beat half attention. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "End a conversation politely when you need to go.\n\nHonest exits beat half attention.",
+        "_default": "End a conversation politely when you need to go.\n\nHonest exits beat half attention."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Calm and Mindset",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAL-035",
+        "practice": "Write down the worst case and how you would handle it.",
+        "why": "Plans shrink fear.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "tall": true,
+      "image": "2026-12-20-reel-6b0b146b.jpg",
+      "video": "2026-12-20-reel-6b0b146b.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Write down the worst case and how you would handle it.\n\nPlans shrink fear.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write down the worst case and how you would handle it.\n\nThat is it. Plans shrink fear.",
+        "facebook": "The practice: Write down the worst case and how you would handle it.\n\nPlans shrink fear.",
+        "tiktok": "Write down the worst case and how you would handle it. Plans shrink fear. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write down the worst case and how you would handle it.\n\nPlans shrink fear.",
+        "_default": "Write down the worst case and how you would handle it.\n\nPlans shrink fear."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Habits and Discipline",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "HAB-060",
+        "practice": "Begin the habit before you feel ready.",
+        "why": "Readiness follows action.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline"
+      },
+      "image": "2026-12-20-carousel-5c2c6af7.jpg",
+      "images": [
+        "2026-12-20-carousel-5c2c6af7.jpg",
+        "2026-12-20-carousel2-5c2c6af7.jpg",
+        "2026-12-20-carousel3-5c2c6af7.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Begin the habit before you feel ready.\n\nReadiness follows action.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Begin the habit before you feel ready.\n\nThat is it. Readiness follows action.",
+        "facebook": "The practice: Begin the habit before you feel ready.\n\nReadiness follows action.",
+        "tiktok": "Begin the habit before you feel ready. Readiness follows action. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Begin the habit before you feel ready.\n\nReadiness follows action.",
+        "_default": "Begin the habit before you feel ready.\n\nReadiness follows action."
+      }
+    }
+  ]
+}
