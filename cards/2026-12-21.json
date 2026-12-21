@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-21",
+  "day_index": 354,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-071",
+        "practice": "Send a long overdue thank-you message.",
+        "why": "Late thanks still lands.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-21-d3762399.jpg",
+      "captions": {
+        "linkedin": "Send a long overdue thank-you message.\n\nThat is the whole assignment. Late thanks still lands.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Send a long overdue thank-you message.\n\nLate thanks still lands.",
+        "facebook": "Send a long overdue thank-you message.\n\nLate thanks still lands.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Send a long overdue thank-you message. Late thanks still lands. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Send a long overdue thank-you message.\n\nLate thanks still lands.",
+        "_default": "Send a long overdue thank-you message.\n\nLate thanks still lands."
+      },
+      "ig_video": "2026-12-21-ig-0280a4c7.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-071",
+        "practice": "Send a long overdue thank-you message.",
+        "why": "Late thanks still lands.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-21-story-0280a4c7.jpg",
+      "captions": {
+        "linkedin": "Send a long overdue thank-you message.\n\nThat is the whole assignment. Late thanks still lands.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Send a long overdue thank-you message.\n\nLate thanks still lands.",
+        "facebook": "Send a long overdue thank-you message.\n\nLate thanks still lands.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Send a long overdue thank-you message. Late thanks still lands. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Send a long overdue thank-you message.\n\nLate thanks still lands.",
+        "_default": "Send a long overdue thank-you message.\n\nLate thanks still lands."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Fitness and Health",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "FIT-078",
+        "practice": "Get some sun on your face this afternoon.",
+        "why": "Daylight helps mood and sleep.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "tall": true,
+      "image": "2026-12-21-reel-5b9c8e88.jpg",
+      "video": "2026-12-21-reel-5b9c8e88.mp4",
+      "captions": {
+        "linkedin": "Get some sun on your face this afternoon.\n\nThat is the whole assignment. Daylight helps mood and sleep.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Get some sun on your face this afternoon.\n\nDaylight helps mood and sleep.",
+        "facebook": "Get some sun on your face this afternoon.\n\nDaylight helps mood and sleep.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Get some sun on your face this afternoon. Daylight helps mood and sleep. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Get some sun on your face this afternoon.\n\nDaylight helps mood and sleep.",
+        "_default": "Get some sun on your face this afternoon.\n\nDaylight helps mood and sleep."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-102",
+        "practice": "Ask a hard question calmly in a meeting.",
+        "why": "Good questions improve outcomes.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-21-carousel-9d9a8773.jpg",
+      "images": [
+        "2026-12-21-carousel-9d9a8773.jpg",
+        "2026-12-21-carousel2-9d9a8773.jpg",
+        "2026-12-21-carousel3-9d9a8773.jpg"
+      ],
+      "captions": {
+        "linkedin": "Ask a hard question calmly in a meeting.\n\nThat is the whole assignment. Good questions improve outcomes.\n\nEvery check-in in GRAVITAS shapes the Stone a little more. Miss a day and it waits. Come back and it keeps building.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Ask a hard question calmly in a meeting.\n\nGood questions improve outcomes.",
+        "facebook": "Ask a hard question calmly in a meeting.\n\nGood questions improve outcomes.\n\nEvery practice you finish in GRAVITAS adds to your Stone.",
+        "tiktok": "Ask a hard question calmly in a meeting. Good questions improve outcomes. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Ask a hard question calmly in a meeting.\n\nGood questions improve outcomes.",
+        "_default": "Ask a hard question calmly in a meeting.\n\nGood questions improve outcomes."
+      }
+    }
+  ]
+}
