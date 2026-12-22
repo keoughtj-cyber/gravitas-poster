@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-22",
+  "day_index": 355,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-200",
+        "practice": "Spend an hour helping someone without being asked.",
+        "why": "Generosity strengthens bonds.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-22-b7c674f9.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Spend an hour helping someone without being asked.\nGenerosity strengthens bonds.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds. One rep is enough.",
+        "facebook": "The practice: Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds.",
+        "tiktok": "Spend an hour helping someone without being asked. Generosity strengthens bonds. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds.",
+        "_default": "Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds."
+      },
+      "ig_video": "2026-12-22-ig-71ff8408.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-200",
+        "practice": "Spend an hour helping someone without being asked.",
+        "why": "Generosity strengthens bonds.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-22-story-71ff8408.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Spend an hour helping someone without being asked.\nGenerosity strengthens bonds.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds. One rep is enough.",
+        "facebook": "The practice: Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds.",
+        "tiktok": "Spend an hour helping someone without being asked. Generosity strengthens bonds. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds.",
+        "_default": "Spend an hour helping someone without being asked.\n\nGenerosity strengthens bonds."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Habits and Discipline",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "HAB-192",
+        "practice": "Fill up your gas tank before it runs low.",
+        "why": "Running on empty adds stress.",
+        "pillar": "Respect",
+        "area": "Habits and Discipline"
+      },
+      "tall": true,
+      "image": "2026-12-22-reel-1b8a9c0f.jpg",
+      "video": "2026-12-22-reel-1b8a9c0f.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Fill up your gas tank before it runs low.\nRunning on empty adds stress.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Fill up your gas tank before it runs low.\n\nRunning on empty adds stress. One rep is enough.",
+        "facebook": "The practice: Fill up your gas tank before it runs low.\n\nRunning on empty adds stress.",
+        "tiktok": "Fill up your gas tank before it runs low. Running on empty adds stress. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Fill up your gas tank before it runs low.\n\nRunning on empty adds stress.",
+        "_default": "Fill up your gas tank before it runs low.\n\nRunning on empty adds stress."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-079",
+        "practice": "Thank someone who helped your project behind the scenes.",
+        "why": "Hidden help deserves credit.",
+        "pillar": "Character",
+        "area": "Career and Leadership"
+      },
+      "image": "2026-12-22-carousel-bf4699c5.jpg",
+      "images": [
+        "2026-12-22-carousel-bf4699c5.jpg",
+        "2026-12-22-carousel2-bf4699c5.jpg",
+        "2026-12-22-carousel3-bf4699c5.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Thank someone who helped your project behind the scenes.\nHidden help deserves credit.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Thank someone who helped your project behind the scenes.\n\nHidden help deserves credit. One rep is enough.",
+        "facebook": "The practice: Thank someone who helped your project behind the scenes.\n\nHidden help deserves credit.",
+        "tiktok": "Thank someone who helped your project behind the scenes. Hidden help deserves credit. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Thank someone who helped your project behind the scenes.\n\nHidden help deserves credit.",
+        "_default": "Thank someone who helped your project behind the scenes.\n\nHidden help deserves credit."
+      }
+    }
+  ]
+}
