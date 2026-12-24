@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-24",
+  "day_index": 357,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-095",
+        "practice": "Face one awkward situation instead of avoiding it.",
+        "why": "Awkward fades when faced.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-24-15240516.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "facebook": "The practice: Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "tiktok": "Face one awkward situation instead of avoiding it. Awkward fades when faced. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "_default": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced."
+      },
+      "ig_video": "2026-12-24-ig-de04f42e.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-095",
+        "practice": "Face one awkward situation instead of avoiding it.",
+        "why": "Awkward fades when faced.",
+        "pillar": "Confidence",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-24-story-de04f42e.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "facebook": "The practice: Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "tiktok": "Face one awkward situation instead of avoiding it. Awkward fades when faced. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced.",
+        "_default": "Face one awkward situation instead of avoiding it.\n\nAwkward fades when faced."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Career and Leadership",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAR-093",
+        "practice": "Reach out to a former colleague and catch up.",
+        "why": "Old ties lead to new chances.",
+        "pillar": "Confidence",
+        "area": "Career and Leadership"
+      },
+      "tall": true,
+      "image": "2026-12-24-reel-46865df0.jpg",
+      "video": "2026-12-24-reel-46865df0.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Reach out to a former colleague and catch up.\n\nOld ties lead to new chances.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Reach out to a former colleague and catch up.\n\nOld ties lead to new chances.",
+        "facebook": "The practice: Reach out to a former colleague and catch up.\n\nOld ties lead to new chances.",
+        "tiktok": "Reach out to a former colleague and catch up. Old ties lead to new chances. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Reach out to a former colleague and catch up.\n\nOld ties lead to new chances.",
+        "_default": "Reach out to a former colleague and catch up.\n\nOld ties lead to new chances."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Fitness and Health",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "FIT-018",
+        "practice": "Eat slowly and put your fork down between bites.",
+        "why": "Slow eating helps you notice fullness.",
+        "pillar": "Respect",
+        "area": "Fitness and Health"
+      },
+      "image": "2026-12-24-carousel-f780f8c3.jpg",
+      "images": [
+        "2026-12-24-carousel-f780f8c3.jpg",
+        "2026-12-24-carousel2-f780f8c3.jpg",
+        "2026-12-24-carousel3-f780f8c3.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Eat slowly and put your fork down between bites.\n\nSlow eating helps you notice fullness.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Eat slowly and put your fork down between bites.\n\nSlow eating helps you notice fullness.",
+        "facebook": "The practice: Eat slowly and put your fork down between bites.\n\nSlow eating helps you notice fullness.",
+        "tiktok": "Eat slowly and put your fork down between bites. Slow eating helps you notice fullness. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Eat slowly and put your fork down between bites.\n\nSlow eating helps you notice fullness.",
+        "_default": "Eat slowly and put your fork down between bites.\n\nSlow eating helps you notice fullness."
+      }
+    }
+  ]
+}
