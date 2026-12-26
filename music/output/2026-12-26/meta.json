@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-26",
+  "pillar": "Respect",
+  "prompt": "dark cinematic hybrid, 125 BPM, low brass, war drums, pounding low drums, intense and relentless, huge and gritty, instrumental",
+  "take": 0,
+  "date_seed": 1693565179,
+  "chosen_seed": 1694565182,
+  "second_seed": 1693565179,
+  "attempts": [
+    {
+      "prompt": "dark cinematic hybrid, 125 BPM, low brass, war drums, pounding low drums, intense and relentless, huge and gritty, instrumental",
+      "source": "rotation",
+      "candidates": [
+        {
+          "peak": 0.7099,
+          "rms_dbfs": -16.9,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 0.0,
+          "loudness_spread_db": 1.66,
+          "score": -1.66,
+          "rejected": [],
+          "seed": 1693565179
+        },
+        {
+          "peak": 0.5732,
+          "rms_dbfs": -13.86,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 1e-05,
+          "loudness_spread_db": 0.98,
+          "score": -0.98,
+          "rejected": [],
+          "seed": 1694565182
+        },
+        {
+          "peak": 0.7183,
+          "rms_dbfs": -14.82,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 1e-05,
+          "loudness_spread_db": 2.39,
+          "score": -2.39,
+          "rejected": [],
+          "seed": 1695565185
+        },
+        {
+          "peak": 0.7266,
+          "rms_dbfs": -14.25,
+          "silent_fraction": 0.0,
+          "clipped_fraction": 0.0,
+          "loudness_spread_db": 3.43,
+          "score": -3.43,
+          "rejected": [],
+          "seed": 1696565188
+        }
+      ]
+    }
+  ],
+  "model": "stabilityai/stable-audio-open-small",
+  "settings": {
+    "steps": 8,
+    "cfg_scale": 1.0,
+    "sampler_type": "pingpong",
+    "seconds_total": 11
+  },
+  "post": {
+    "cut_seconds": 7.0,
+    "fade_in": 0.1,
+    "fade_out": 0.8,
+    "target_lufs": -14.0,
+    "true_peak_db": -1.0,
+    "mp3_bitrate": "192k"
+  },
+  "result": {
+    "seconds_7s": 7.0,
+    "seconds_full": 11.0,
+    "lufs": -14.0,
+    "true_peak_db": -1.95,
+    "bytes": {
+      "gravitas_2026-12-26_7s.mp3": 169316,
+      "gravitas_2026-12-26_7s.wav": 1234878,
+      "gravitas_2026-12-26_full.wav": 1940478,
+      "gravitas_2026-12-26_7s_b.mp3": 169316
+    }
+  }
+}
