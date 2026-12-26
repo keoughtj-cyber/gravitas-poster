@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "day_index": 359,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-139",
+        "practice": "Take a short nap or rest when you are drained.",
+        "why": "Rest refuels you.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-26-d759ffc5.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Take a short nap or rest when you are drained.\nRest refuels you.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Take a short nap or rest when you are drained.\n\nThat is it. Rest refuels you.",
+        "facebook": "The practice: Take a short nap or rest when you are drained.\n\nRest refuels you.",
+        "tiktok": "Take a short nap or rest when you are drained. Rest refuels you. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Take a short nap or rest when you are drained.\n\nRest refuels you.",
+        "_default": "Take a short nap or rest when you are drained.\n\nRest refuels you."
+      },
+      "ig_video": "2026-12-26-ig-f18e27f5.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-139",
+        "practice": "Take a short nap or rest when you are drained.",
+        "why": "Rest refuels you.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "story": true,
+      "image": "2026-12-26-story-f18e27f5.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Take a short nap or rest when you are drained.\nRest refuels you.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Take a short nap or rest when you are drained.\n\nThat is it. Rest refuels you.",
+        "facebook": "The practice: Take a short nap or rest when you are drained.\n\nRest refuels you.",
+        "tiktok": "Take a short nap or rest when you are drained. Rest refuels you. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Take a short nap or rest when you are drained.\n\nRest refuels you.",
+        "_default": "Take a short nap or rest when you are drained.\n\nRest refuels you."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Fitness and Health",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "FIT-107",
+        "practice": "Eat a vegetable at breakfast.",
+        "why": "Early plants start the day right.",
+        "pillar": "Character",
+        "area": "Fitness and Health"
+      },
+      "tall": true,
+      "image": "2026-12-26-reel-21fe0e7d.jpg",
+      "video": "2026-12-26-reel-21fe0e7d.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Eat a vegetable at breakfast.\nEarly plants start the day right.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Eat a vegetable at breakfast.\n\nThat is it. Early plants start the day right.",
+        "facebook": "The practice: Eat a vegetable at breakfast.\n\nEarly plants start the day right.",
+        "tiktok": "Eat a vegetable at breakfast. Early plants start the day right. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Eat a vegetable at breakfast.\n\nEarly plants start the day right.",
+        "_default": "Eat a vegetable at breakfast.\n\nEarly plants start the day right."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "REL-159",
+        "practice": "Write down one thing your partner or friend did well this week.",
+        "why": "Noticing keeps you grateful.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-26-carousel-3bf1b980.jpg",
+      "images": [
+        "2026-12-26-carousel-3bf1b980.jpg",
+        "2026-12-26-carousel2-3bf1b980.jpg",
+        "2026-12-26-carousel3-3bf1b980.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Write down one thing your partner or friend did well this week.\nNoticing keeps you grateful.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write down one thing your partner or friend did well this week.\n\nThat is it. Noticing keeps you grateful.",
+        "facebook": "The practice: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "tiktok": "Write down one thing your partner or friend did well this week. Noticing keeps you grateful. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "_default": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful."
+      }
+    }
+  ]
+}
