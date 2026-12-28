@@ -27,8 +27,11 @@ _extra = None
 
 
 def extra(practice):
-    """concept and source for a practice id, from ig_extra.csv."""
+    """concept and source for a practice: from its sheet row when the published library has those
+    columns, otherwise from ig_extra.csv. Either can be blank or missing."""
     global _extra
+    if "source" in practice:
+        return practice
     if _extra is None:
         _extra = {}
         if EXTRA.exists():
@@ -145,7 +148,8 @@ def story_card(practice, day, out_path, focus=""):
 # ---------- carousel ----------
 
 def carousel(practice, day, focus=""):
-    """Three 4:5 slides: the practice, why it works, save and send."""
+    """4:5 slides: the practice, why it works, save and send. A practice with no concept and no
+    source has nothing to add on the second slide, so it gets two slides, with the why on the first."""
     w, h = 1080, 1350
     color = accent(practice)
     more = extra(practice)
@@ -153,37 +157,43 @@ def carousel(practice, day, focus=""):
     hf, wf = font("Inter-Bold.otf", 92), font("Inter-Italic.otf", 42)
     kf, sf = font("Inter-Bold.otf", 30), font("Inter-Medium.otf", 30)
     slides = []
+    explained = bool(more.get("concept") or more.get("source"))
+    total = 3 if explained else 2
 
     def slide(n):
         img = background(w, h, color, seed=n)
         d = ImageDraw.Draw(img)
         header(d, w, 90, day)
-        page = f"{n} / 3"
+        page = f"{n} / {total}"
         spaced(d, (w - MARGIN - spaced_width(d, page, sf, 3), h - 120), page, sf, DIM, 3)
         return img, d
 
     img, d = slide(1)
     lines = wrap(d, practice["practice"].rstrip(". "), hf, width)
-    y = int(h * 0.5 - len(lines) * 122 / 2)
+    why = [] if explained or not practice.get("why") else wrap(d, sentence(practice["why"]), wf, width)
+    y = int(h * 0.5 - (len(lines) * 122 + (44 + len(why) * 56 if why else 0)) / 2)
     spaced(d, (MARGIN, y - 80), kicker(practice, focus), kf, color, 5)
-    lines_at(d, lines, hf, y, WHITE, 122)
-    spaced(d, (MARGIN, h - 120), "SWIPE FOR WHY IT WORKS  \u2192", sf, GREY, 3)
+    y = lines_at(d, lines, hf, y, WHITE, 122) + 44
+    lines_at(d, why, wf, y, GREY, 56)
+    if explained:
+        spaced(d, (MARGIN, h - 120), "SWIPE FOR WHY IT WORKS  \u2192", sf, GREY, 3)
     slides.append(img)
 
-    img, d = slide(2)
-    bf = font("Inter-Bold.otf", 70)
-    y = 360
-    spaced(d, (MARGIN, y), "WHY IT WORKS", kf, color, 5)
-    y = lines_at(d, wrap(d, sentence(practice.get("why", "")), bf, width), bf, y + 80, WHITE, 88) + 50
-    d.rectangle([MARGIN, y, MARGIN + 80, y + 6], fill=color)
-    y += 50
-    if more.get("concept"):
-        y = lines_at(d, wrap(d, f"Principle: {sentence(more['concept'])}", wf, width), wf, y, GREY, 56) + 12
-    if more.get("source"):
-        lines_at(d, wrap(d, f"Source: {sentence(more['source'])}", wf, width), wf, y, GREY, 56)
-    slides.append(img)
+    if explained:
+        img, d = slide(2)
+        bf = font("Inter-Bold.otf", 70)
+        y = 360
+        spaced(d, (MARGIN, y), "WHY IT WORKS", kf, color, 5)
+        y = lines_at(d, wrap(d, sentence(practice.get("why", "")), bf, width), bf, y + 80, WHITE, 88) + 50
+        d.rectangle([MARGIN, y, MARGIN + 80, y + 6], fill=color)
+        y += 50
+        if more.get("concept"):
+            y = lines_at(d, wrap(d, f"Principle: {sentence(more['concept'])}", wf, width), wf, y, GREY, 56) + 12
+        if more.get("source"):
+            lines_at(d, wrap(d, f"Source: {sentence(more['source'])}", wf, width), wf, y, GREY, 56)
+        slides.append(img)
 
-    img, d = slide(3)
+    img, d = slide(total)
     cf = font("Inter-Bold.otf", 80)
     lines = wrap(d, "Do it once. Then tell us how it went.", cf, width)
     y = lines_at(d, lines, cf, int(h * 0.44 - len(lines) * 98 / 2), WHITE, 98) + 50

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """GRAVITAS daily poster.
 
-Picks the day's Base practice from the published library, draws a dark
+Looks up the day's Base practice in the published schedule, draws a dark
 1080x1350 card, and schedules it on every connected Buffer channel.
 
   python post_daily.py render     # writes cards/YYYY-MM-DD.jpg and cards/YYYY-MM-DD.json
@@ -21,6 +21,7 @@ import sys
 import textwrap
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -40,6 +41,11 @@ BUFFER_URL = os.environ.get("BUFFER_URL", "https://api.buffer.com")
 PILLARS = [p.strip() for p in os.environ.get("BASE_PILLAR_ORDER", "Confidence,Character,Respect").split(",")]
 BASE_EPOCH = dt.date.fromisoformat(os.environ.get("BASE_EPOCH", "2026-01-01"))
 BASE_SEED = int(os.environ.get("BASE_SEED", "0x6761766974617321"), 0)
+
+# The sheet tab that says which practice belongs to each date. The app reads the same tab.
+SCHEDULE_GID = os.environ.get("SCHEDULE_GID", "900010")
+# The noon and evening posts skip anything posted this many days back, or scheduled this many days ahead.
+REPEAT_DAYS = int(os.environ.get("REPEAT_DAYS", "60"))
 
 # Focus areas, used by the reel and the carousel.
 AREA_ORDER = [a.strip() for a in os.environ.get(
@@ -104,7 +110,67 @@ def load_library():
     return rows
 
 
-# ---------- Base pick (port of DailyPlanner) ----------
+# ---------- schedule ----------
+
+def schedule_url():
+    """The schedule tab is published from the same sheet as the library, so only the gid differs."""
+    url = os.environ.get("SCHEDULE_CSV_URL", "").strip()
+    library = os.environ.get("LIBRARY_CSV_URL", "").strip()
+    if url or not library:
+        return url
+    parts = urllib.parse.urlsplit(library)
+    query = dict(urllib.parse.parse_qsl(parts.query))
+    query["gid"] = SCHEDULE_GID
+    return urllib.parse.urlunsplit(parts._replace(query=urllib.parse.urlencode(query), fragment=""))
+
+
+def parse_schedule(text):
+    """{date: practice id}. Raises ValueError when the text is not the schedule tab."""
+    reader = csv.DictReader(io.StringIO(text))
+    names = {(n or "").strip().lower(): n for n in reader.fieldnames or []}
+    if "date" not in names or "practice_id" not in names:
+        # Google answers a wrong or unpublished gid with a web page, not an error.
+        raise ValueError("no date and practice_id columns")
+    schedule = {}
+    for row in reader:
+        try:
+            day = dt.date.fromisoformat((row[names["date"]] or "").strip())
+        except ValueError:
+            continue
+        practice_id = (row[names["practice_id"]] or "").strip()
+        if practice_id:
+            schedule[day] = practice_id
+    return schedule
+
+
+def load_schedule(tries=3, wait=10):
+    """The published schedule, or {} when it cannot be read, so the day still gets a post."""
+    url = schedule_url()
+    path = os.environ.get("SCHEDULE_CSV_PATH", "").strip()
+    if not url and not path:
+        print("WARNING: no schedule link, using the old rule for the Base practice.")
+        return {}
+    problem = ""
+    for attempt in range(tries):
+        try:
+            if url:
+                req = urllib.request.Request(url, headers={"User-Agent": "gravitas-poster"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    text = r.read().decode("utf-8-sig")
+            else:
+                text = Path(path).read_text(encoding="utf-8-sig")
+            schedule = parse_schedule(text)
+            print(f"Schedule: {len(schedule)} days" + (f", through {max(schedule)}" if schedule else ""))
+            return schedule
+        except (OSError, ValueError) as e:
+            problem = str(e)
+            if attempt + 1 < tries:
+                time.sleep(wait)
+    print(f"WARNING: could not read the schedule ({problem}), using the old rule for the Base practice.")
+    return {}
+
+
+# ---------- Base pick ----------
 
 MASK = (1 << 64) - 1
 
@@ -153,8 +219,23 @@ def swift_shuffle(items, rng):
         i += 1
 
 
-def pick_base(rows, day):
-    """Port of DailyPlanner.computeBaseItem(for:)."""
+def pick_base(rows, day, schedule):
+    """The scheduled practice for the day, or the old rule when the date or its practice is missing.
+    Returns the practice, the day index, and which of the two picked it."""
+    practice_id = schedule.get(day)
+    if practice_id:
+        found = next((r for r in rows if r.get("id") == practice_id), None)
+        if found:
+            return found, day_index(day), "schedule"
+        print(f"WARNING: {practice_id}, scheduled for {day}, is not in the library. Using the old rule.")
+    elif schedule:
+        print(f"WARNING: {day} is not in the schedule. Using the old rule.")
+    return (*pick_base_by_rule(rows, day), "rule")
+
+
+def pick_base_by_rule(rows, day):
+    """Port of the app's rule from before the schedule (DailyPlanner.computeBaseItem(for:)).
+    It reshuffles whenever a practice is added or removed."""
     idx = day_index(day)
     pillar = PILLARS[idx % len(PILLARS)]
     pool = [r for r in rows if r["pillar"].lower() == pillar.lower()]
@@ -167,8 +248,20 @@ def pick_base(rows, day):
     return pool[step % len(pool)], idx
 
 
-def pick_area(rows, day, area, pillar, avoid_id=""):
-    """The Base rule run inside one area, for the given pillar."""
+def nearby_ids(day, schedule):
+    """Ids posted in the last REPEAT_DAYS days (from cards/) or scheduled for the next REPEAT_DAYS."""
+    ids = set()
+    for n in range(1, REPEAT_DAYS + 1):
+        ids.add(schedule.get(day + dt.timedelta(days=n), ""))
+        card = CARDS / f"{day - dt.timedelta(days=n)}.json"
+        if card.exists():
+            ids |= {s["practice"].get("id", "") for s in json.loads(card.read_text())["slots"]}
+    return ids - {""}
+
+
+def pick_area(rows, day, area, pillar, avoid=()):
+    """The old Base rule run inside one area, for the given pillar. Moves on to the next practice
+    in the shuffle while the pick is in avoid, unless every practice is."""
     idx = day_index(day)
     in_area = [r for r in rows if r.get("area", "").lower() == area.lower()]
     if not in_area:
@@ -176,24 +269,24 @@ def pick_area(rows, day, area, pillar, avoid_id=""):
     pool = [r for r in in_area if r["pillar"].lower() == pillar.lower()] or in_area
     pool.sort(key=lambda r: r.get("id", ""))
     swift_shuffle(pool, SplitMix64(BASE_SEED ^ stable_hash(f"{pillar}|{area}")))
-    pick = pool[(idx // 3) % len(pool)]
-    if pick.get("id") == avoid_id and len(pool) > 1:
-        pick = pool[(idx // 3 + 1) % len(pool)]
-    return pick
+    turn = [pool[(idx // 3 + k) % len(pool)] for k in range(len(pool))]
+    return next((r for r in turn if r.get("id") not in avoid), turn[0])
 
 
-def day_slots(rows, day):
+def day_slots(rows, day, schedule):
     """Every post for the day: the main Base post, then one per area."""
-    base, idx = pick_base(rows, day)
-    slots = [{"key": "base", "area": "", "offset_hours": 0, "practice": base}]
+    base, idx, picked_by = pick_base(rows, day, schedule)
+    avoid = nearby_ids(day, schedule) | {base.get("id")}
+    slots = [{"key": "base", "area": "", "offset_hours": 0, "practice": base, "picked_by": picked_by}]
     if STORY_POST:
         slots.append({"key": "story", "area": "", "offset_hours": 0, "practice": base, "story": True})
     if REEL_POST and AREA_ORDER:
         # One focus area a day, rotating through AREA_ORDER.
         n = idx % len(AREA_ORDER) + 1
         area = AREA_ORDER[n - 1]
-        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], base.get("id", ""))
+        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], avoid)
         if practice:
+            avoid.add(practice.get("id"))
             slots.append({"key": "reel", "area": area, "offset_hours": hours_after_post(REEL_TIME),
                           "practice": practice, "tall": True})
     if IG_DESIGN and CAROUSEL_POST and AREA_ORDER:
@@ -202,7 +295,7 @@ def day_slots(rows, day):
         order = [(idx + 2 + k) % len(AREA_ORDER) + 1 for k in range(len(AREA_ORDER))]
         n = next((m for m in order if AREA_ORDER[m - 1].lower() not in taken), order[0])
         area = AREA_ORDER[n - 1]
-        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], base.get("id", ""))
+        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], avoid)
         if practice:
             slots.append({"key": "carousel", "area": area, "offset_hours": hours_after_post(CAROUSEL_TIME),
                           "practice": practice})
@@ -558,7 +651,7 @@ def short_area(practice):
 def cmd_render():
     day = target_day()
     stem = day.isoformat()
-    slots, idx = day_slots(load_library(), day)
+    slots, idx = day_slots(load_library(), day, load_schedule())
     keep = set()
     for slot in slots:
         tmp = CARDS / "_render.jpg"
@@ -623,7 +716,7 @@ def cmd_render():
 
 def cmd_preview():
     day = target_day()
-    slots, idx = day_slots(load_library(), day)
+    slots, idx = day_slots(load_library(), day, load_schedule())
     print(f"{day} day {idx}")
     for slot in slots:
         p = slot["practice"]
