@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-28",
+  "day_index": 361,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-159",
+        "practice": "Write down one thing your partner or friend did well this week.",
+        "why": "Noticing keeps you grateful.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "image": "2026-12-28-67c05366.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful. One rep is enough.",
+        "facebook": "The practice: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "tiktok": "Write down one thing your partner or friend did well this week. Noticing keeps you grateful. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "_default": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful."
+      },
+      "ig_video": "2026-12-28-ig-fef149f8.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "REL-159",
+        "practice": "Write down one thing your partner or friend did well this week.",
+        "why": "Noticing keeps you grateful.",
+        "pillar": "Character",
+        "area": "Relationships and Friendships"
+      },
+      "story": true,
+      "image": "2026-12-28-story-fef149f8.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful. One rep is enough.",
+        "facebook": "The practice: Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "tiktok": "Write down one thing your partner or friend did well this week. Noticing keeps you grateful. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful.",
+        "_default": "Write down one thing your partner or friend did well this week.\n\nNoticing keeps you grateful."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "REL-176",
+        "practice": "Ask a friend what is going on in their life and dig deeper.",
+        "why": "Depth turns friends into close friends.",
+        "pillar": "Confidence",
+        "area": "Relationships and Friendships"
+      },
+      "tall": true,
+      "image": "2026-12-28-reel-11f7f756.jpg",
+      "video": "2026-12-28-reel-11f7f756.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Ask a friend what is going on in their life and dig deeper.\n\nDepth turns friends into close friends.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Ask a friend what is going on in their life and dig deeper.\n\nDepth turns friends into close friends. One rep is enough.",
+        "facebook": "The practice: Ask a friend what is going on in their life and dig deeper.\n\nDepth turns friends into close friends.",
+        "tiktok": "Ask a friend what is going on in their life and dig deeper. Depth turns friends into close friends. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Ask a friend what is going on in their life and dig deeper.\n\nDepth turns friends into close friends.",
+        "_default": "Ask a friend what is going on in their life and dig deeper.\n\nDepth turns friends into close friends."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Calm and Mindset",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAL-133",
+        "practice": "Listen to music that calms you for ten minutes.",
+        "why": "Sound can soothe.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset"
+      },
+      "image": "2026-12-28-carousel-b4b1bd89.jpg",
+      "images": [
+        "2026-12-28-carousel-b4b1bd89.jpg",
+        "2026-12-28-carousel2-b4b1bd89.jpg",
+        "2026-12-28-carousel3-b4b1bd89.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Listen to music that calms you for ten minutes.\n\nSound can soothe.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "The practice: Listen to music that calms you for ten minutes.\n\nSound can soothe. One rep is enough.",
+        "facebook": "The practice: Listen to music that calms you for ten minutes.\n\nSound can soothe.",
+        "tiktok": "Listen to music that calms you for ten minutes. Sound can soothe. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Listen to music that calms you for ten minutes.\n\nSound can soothe.",
+        "_default": "Listen to music that calms you for ten minutes.\n\nSound can soothe."
+      }
+    }
+  ]
+}
