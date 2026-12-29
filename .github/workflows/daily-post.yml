@@ -38,6 +38,7 @@ env:
   POST_TZ: ${{ vars.POST_TZ || 'America/New_York' }}
   POST_TIME: ${{ vars.POST_TIME || '07:00' }}
   LIBRARY_CSV_URL: ${{ vars.LIBRARY_CSV_URL }}
+  SCHEDULE_CSV_URL: ${{ vars.SCHEDULE_CSV_URL }}
   APP_LINK: ${{ vars.APP_LINK }}
   CARD_FOOTER: ${{ vars.CARD_FOOTER || 'ONE PRACTICE A DAY' }}
   BUFFER_SERVICES: ${{ github.event.inputs.services || vars.BUFFER_SERVICES }}
