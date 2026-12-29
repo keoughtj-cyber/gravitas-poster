@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-30",
+  "day_index": 363,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-174",
+        "practice": "Write a goal with a number and a date.",
+        "why": "Clear goals get met.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline",
+        "concept": "Plan and prioritize",
+        "source": "Locke and Latham 2002, goal setting"
+      },
+      "picked_by": "schedule",
+      "image": "2026-12-30-ad96d789.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Write a goal with a number and a date.\nClear goals get met.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write a goal with a number and a date.\n\nClear goals get met.",
+        "facebook": "The practice: Write a goal with a number and a date.\n\nClear goals get met.",
+        "tiktok": "Write a goal with a number and a date. Clear goals get met. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write a goal with a number and a date.\n\nClear goals get met.",
+        "_default": "Write a goal with a number and a date.\n\nClear goals get met."
+      },
+      "ig_video": "2026-12-30-ig-800e145c.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "HAB-174",
+        "practice": "Write a goal with a number and a date.",
+        "why": "Clear goals get met.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline",
+        "concept": "Plan and prioritize",
+        "source": "Locke and Latham 2002, goal setting"
+      },
+      "story": true,
+      "image": "2026-12-30-story-800e145c.jpg",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Write a goal with a number and a date.\nClear goals get met.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Write a goal with a number and a date.\n\nClear goals get met.",
+        "facebook": "The practice: Write a goal with a number and a date.\n\nClear goals get met.",
+        "tiktok": "Write a goal with a number and a date. Clear goals get met. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Write a goal with a number and a date.\n\nClear goals get met.",
+        "_default": "Write a goal with a number and a date.\n\nClear goals get met."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Calm and Mindset",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "CAL-250",
+        "practice": "List every open worry, then cross out what is not yours.",
+        "why": "The list is shorter than it felt.",
+        "pillar": "Character",
+        "area": "Calm and Mindset",
+        "concept": "Write it out",
+        "source": "Pennebaker 1997, writing about experiences"
+      },
+      "tall": true,
+      "image": "2026-12-30-reel-a67b9ba3.jpg",
+      "video": "2026-12-30-reel-a67b9ba3.mp4",
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: List every open worry, then cross out what is not yours.\nThe list is shorter than it felt.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD CHARACTER.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "List every open worry, then cross out what is not yours.\n\nThe list is shorter than it felt.",
+        "facebook": "The practice: List every open worry, then cross out what is not yours.\n\nThe list is shorter than it felt.",
+        "tiktok": "List every open worry, then cross out what is not yours. The list is shorter than it felt. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "List every open worry, then cross out what is not yours.\n\nThe list is shorter than it felt.",
+        "_default": "List every open worry, then cross out what is not yours.\n\nThe list is shorter than it felt."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Relationships and Friendships",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "REL-151",
+        "practice": "Keep your voice down when you feel your anger rise.",
+        "why": "Volume rarely helps the point.",
+        "pillar": "Respect",
+        "area": "Relationships and Friendships",
+        "concept": "Handle conflict well",
+        "source": ""
+      },
+      "image": "2026-12-30-carousel-e9bc8496.jpg",
+      "images": [
+        "2026-12-30-carousel-e9bc8496.jpg",
+        "2026-12-30-carousel2-e9bc8496.jpg",
+        "2026-12-30-carousel3-e9bc8496.jpg"
+      ],
+      "captions": {
+        "linkedin": "Most growth is invisible while it is happening. The Stone in GRAVITAS makes it visible.\n\nThe practice: Keep your voice down when you feel your anger rise.\nVolume rarely helps the point.\n\nSmall, repeatable, and done alone. That is how the Stone gets heavy.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Keep your voice down when you feel your anger rise.\n\nVolume rarely helps the point.",
+        "facebook": "The practice: Keep your voice down when you feel your anger rise.\n\nVolume rarely helps the point.",
+        "tiktok": "Keep your voice down when you feel your anger rise. Volume rarely helps the point. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Keep your voice down when you feel your anger rise.\n\nVolume rarely helps the point.",
+        "_default": "Keep your voice down when you feel your anger rise.\n\nVolume rarely helps the point."
+      }
+    }
+  ]
+}
