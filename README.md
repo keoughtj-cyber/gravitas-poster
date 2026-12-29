@@ -7,7 +7,7 @@ Every morning GitHub runs `post_daily.py`, which:
 1. Reads the published `library_publish` CSV from the GRAVITAS Google Sheet.
 2. Looks up the day's Base practice in the sheet's published `schedule` tab, the same tab the app reads (see Matching the app).
 3. Draws a 1080x1350 black card in the gravitas_ccr style (GRAVITAS, date, BUILD plus the pillar, practice, why in italics) and commits it to `cards/`.
-4. Schedules it on Buffer for `POST_TIME` with a caption written for each network (`captions.json`).
+4. Schedules it on Buffer, a day ahead, for `POST_TIME` with a caption written for each network (`captions.json`).
 5. At 7 p.m. (`REEL_TIME`) it also posts an Instagram reel: a 7-second 9:16 video with a new original track composed for that date by `music.py` (key, scale, chords, tempo, instruments, and rhythm all change daily, nothing to license) of one Focus area card (the area rotates daily through Habits, Relationships, Career, Calm, and Fitness) with the Focus caption. `REEL_POST` turns it off, `REEL_TIME` moves it. The video is built with the bundled ffmpeg from `imageio-ffmpeg` and served to Buffer through jsDelivr so it arrives as video/mp4.
 6. Writes `posted/DATE.json` so a re-run never posts twice.
 
@@ -71,7 +71,8 @@ From now on it runs every morning by itself. Buffer publishes at `POST_TIME`.
 ### 6. Turning it off or skipping a day
 
 - Pause: Actions tab, Daily post, the three dots, Disable workflow.
-- Skip one post: delete it in Buffer before it goes out.
+- Skip one post: delete it in Buffer before it goes out. It is there from the day before.
+- After pausing, tomorrow's posts may already be on Buffer. Delete them there too.
 
 ### 7. Run it on your Mac (optional)
 
@@ -104,4 +105,4 @@ One thing the server cannot copy: `excludingActiveElsewhere`, which depends on w
 - The run is red: open it in the Actions tab. The last lines say which channel failed and Buffer's reason. Fix it, then Run workflow again. Channels that already succeeded are skipped.
 - "Card image is not reachable": the repo is private. Make it public, or host cards on Cloudflare R2 and set `IMAGE_BASE_URL`.
 - Instagram error about post type: Buffer changed its Instagram options. The script already retries without them; if it still fails, send Claude the error line.
-- No run happened: GitHub sometimes delays scheduled runs at busy times, which is why the job runs hours before `POST_TIME`. GitHub also pauses schedules in repos with no activity for 60 days, but the daily card commit counts as activity.
+- No run happened: GitHub can start scheduled runs many hours late or skip one. Each scheduled run lines up tomorrow's posts, plus any of today's that are missing, so a late run changes nothing. If a run is skipped entirely, the next one sends that day's posts late. Days already on Buffer are never drawn or sent again unless a manual run ticks Post again. GitHub also pauses schedules in repos with no activity for 60 days, but the daily card commit counts as activity.

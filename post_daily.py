@@ -35,6 +35,9 @@ FONTS = ROOT / "fonts"
 
 TZ = ZoneInfo(os.environ.get("POST_TZ", "America/New_York"))
 POST_TIME = os.environ.get("POST_TIME", "07:00")
+# How many days past today to line up on Buffer. The scheduled run uses 1, because GitHub can start it
+# many hours late. More than 1 would pass Buffer's free limit of 10 waiting posts per channel.
+DAYS_AHEAD = int(os.environ.get("DAYS_AHEAD") or "0")
 BUFFER_URL = os.environ.get("BUFFER_URL", "https://api.buffer.com")
 
 # Base rotation settings, copied from DailyPlanner.swift.
@@ -633,14 +636,38 @@ def wait_for_url(url, tries=20):
         except Exception:
             pass
         time.sleep(15)
-    sys.exit(f"Card image is not reachable yet: {url}")
+    raise RuntimeError(f"Card image is not reachable yet: {url}")
 
 
 # ---------- commands ----------
 
 def target_day():
-    override = os.environ.get("POST_DATE", "").strip()
+    # RUN_DATE is the day the run started, so a run that crosses midnight keeps to one day.
+    override = os.environ.get("POST_DATE", "").strip() or os.environ.get("RUN_DATE", "").strip()
     return dt.date.fromisoformat(override) if override else dt.datetime.now(TZ).date()
+
+
+def target_days():
+    """The date asked for, or today and the DAYS_AHEAD days after it."""
+    first = target_day()
+    ahead = 0 if os.environ.get("POST_DATE", "").strip() else DAYS_AHEAD
+    return [first + dt.timedelta(days=n) for n in range(ahead + 1)]
+
+
+def redo():
+    return os.environ.get("REDO", "").lower() == "true"
+
+
+def posted_results(day):
+    marker = POSTED / f"{day}.json"
+    return json.loads(marker.read_text())["results"] if marker.exists() else {}
+
+
+def keep_cards(day):
+    """True when some of the day's posts are already on Buffer. They point at the files in cards/,
+    so those must not be drawn again with new names."""
+    on_buffer = any(r.get("post_id") or r.get("skipped") for r in posted_results(day).values())
+    return on_buffer and not redo() and (CARDS / f"{day}.json").exists()
 
 
 def short_area(practice):
@@ -649,9 +676,21 @@ def short_area(practice):
 
 
 def cmd_render():
-    day = target_day()
+    days = []
+    for day in target_days():
+        if keep_cards(day):
+            print(f"{day} is already on Buffer, keeping its cards.")
+        else:
+            days.append(day)
+    if days:
+        rows, schedule = load_library(), load_schedule()
+        for day in days:
+            render_day(rows, schedule, day)
+
+
+def render_day(rows, schedule, day):
     stem = day.isoformat()
-    slots, idx = day_slots(load_library(), day, load_schedule())
+    slots, idx = day_slots(rows, day, schedule)
     keep = set()
     for slot in slots:
         tmp = CARDS / "_render.jpg"
@@ -729,40 +768,65 @@ def cmd_preview():
 
 
 def cmd_publish():
-    day = target_day()
-    stem = day.isoformat()
-    marker = POSTED / f"{stem}.json"
-    redo = os.environ.get("REDO", "").lower() == "true"
-    previous = json.loads(marker.read_text())["results"] if marker.exists() else {}
-    done = {} if redo else previous
-    # ONLY_SLOTS limits a manual run to some posts, for example base,story,carousel.
-    only = {x.strip() for x in os.environ.get("ONLY_SLOTS", "").split(",") if x.strip()}
-    meta = json.loads((CARDS / f"{stem}.json").read_text())
     base_url = os.environ.get("IMAGE_BASE_URL", "").rstrip("/")
     if not base_url:
         sys.exit("Set IMAGE_BASE_URL.")
-
     channels = buffer_channels()
+    failed = []
+    for day in target_days():
+        failed += [f"{day} {key}" for key in publish_day(day, channels, base_url)]
+    if failed:
+        sys.exit(f"Some posts failed: {', '.join(failed)}")
+
+
+def publish_day(day, channels, base_url):
+    """Schedules the day's posts that are not on Buffer yet. Returns the ones that failed."""
+    stem = day.isoformat()
+    marker = POSTED / f"{stem}.json"
+    previous = posted_results(day)
+    done = {} if redo() else previous
+    # ONLY_SLOTS limits a manual run to some posts, for example base,story,carousel.
+    only = {x.strip() for x in os.environ.get("ONLY_SLOTS", "").split(",") if x.strip()}
+    meta = json.loads((CARDS / f"{stem}.json").read_text())
     results, failed = {}, []
+
+    def save():
+        # After every post, so a crash cannot forget one. Keeps the records this run did not touch.
+        POSTED.mkdir(exist_ok=True)
+        marker.write_text(json.dumps({"date": stem, "results": {**previous, **results}}, indent=2))
+
     for slot in meta["slots"]:
         if only and slot["key"] not in only:
             continue
-        image_url = f"{base_url}/{slot['image']}"
-        wait_for_url(image_url)
-        for name in {slot.get("video"), slot.get("ig_video")} - {None}:
-            wait_for_url(video_link(name, base_url))
-        for name in slot.get("images", [])[1:]:
-            wait_for_url(f"{base_url}/{name}")
-        due = due_at_iso(day, slot["offset_hours"])
+        todo = []
         for ch in channels:
             if (slot.get("story") or slot["key"] in ("reel", "carousel")) and ch["service"] != "instagram":
                 continue
             # The main post keeps the plain service name so older records still count.
             key = ch["service"] if slot["key"] == "base" else f"{slot['key']}:{ch['service']}"
-            if done.get(key, {}).get("post_id"):
+            if done.get(key, {}).get("post_id") or done.get(key, {}).get("skipped"):
                 results[key] = done[key]
-                print(f"Already scheduled {key}, skipping.")
+                print(f"Already scheduled {day} {key}, skipping.")
                 continue
+            todo.append((key, ch))
+        if not todo:
+            continue
+        image_url = f"{base_url}/{slot['image']}"
+        try:
+            wait_for_url(image_url)
+            for name in {slot.get("video"), slot.get("ig_video")} - {None}:
+                wait_for_url(video_link(name, base_url))
+            for name in slot.get("images", [])[1:]:
+                wait_for_url(f"{base_url}/{name}")
+        except RuntimeError as e:
+            for key, ch in todo:
+                failed.append(key)
+                results[key] = {"channel": ch["name"], "error": str(e)}
+                print(f"FAILED {day} {key} ({ch['name']}): {e}")
+            save()
+            continue
+        for key, ch in todo:
+            due = due_at_iso(day, slot["offset_hours"])
             text = slot["captions"].get(ch["service"]) or slot["captions"]["_default"]
             try:
                 video = slot.get("video") or (slot.get("ig_video") if ch["service"] == "instagram" else "")
@@ -770,22 +834,20 @@ def cmd_publish():
                 image_urls = [f"{base_url}/{n}" for n in slot.get("images", [])]
                 post = create_post(ch, text, image_url, due, slot.get("story", False), video_url, image_urls)
                 results[key] = {"channel": ch["name"], "post_id": post["id"], "due_at": post.get("dueAt")}
+                save()
                 print(f"Scheduled {key} ({ch['name']}) for {due}")
             except RuntimeError as e:
                 if "already got this one scheduled or posted" in str(e):
                     # Buffer refuses exact repeats, so this one is already queued or out.
                     results[key] = {"channel": ch["name"], "skipped": "duplicate in Buffer"}
+                    save()
                     print(f"Already in Buffer {key}, skipping.")
                     continue
                 failed.append(key)
                 results[key] = {"channel": ch["name"], "error": str(e)}
+                save()
                 print(f"FAILED {key} ({ch['name']}): {e}")
-
-    POSTED.mkdir(exist_ok=True)
-    # Keep the records of posts this run did not touch.
-    marker.write_text(json.dumps({"date": stem, "results": {**previous, **results}}, indent=2))
-    if failed:
-        sys.exit(f"Some posts failed: {', '.join(failed)}")
+    return failed
 
 
 if __name__ == "__main__":
