@@ -65,6 +65,75 @@ class Repeats(unittest.TestCase):
         self.assertIsNotNone(post_daily.pick_area(ROWS, DAY, AREAS[0], "Respect", everything))
 
 
+class DayAhead(unittest.TestCase):
+    """Whole runs against a pretend Buffer."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+        self.sent, self.drawn, self.fail = [], [], set()
+        env = {"POST_DATE": "", "REDO": "", "ONLY_SLOTS": "", "IMAGE_BASE_URL": "https://example.com"}
+        for patch in (
+            mock.patch.dict(os.environ, env),
+            mock.patch.multiple(
+                post_daily, CARDS=self.root / "cards", POSTED=self.root / "posted", DAYS_AHEAD=1,
+                load_library=lambda: ROWS, load_schedule=lambda: {}, render_day=self.draw, wait_for_url=lambda url: None,
+                buffer_channels=lambda: [{"id": "1", "name": "gravitas_ccr", "service": "instagram"}],
+                create_post=self.send),
+        ):
+            patch.start()
+            self.addCleanup(patch.stop)
+
+    def draw(self, rows, schedule, day):
+        self.drawn.append(str(day))
+        slots = [{"key": k, "offset_hours": 0, "image": f"{day}-{k}.jpg", "captions": {"_default": f"{day} {k}"}}
+                 for k in ("base", "carousel")]
+        (self.root / "cards").mkdir(exist_ok=True)
+        (self.root / "cards" / f"{day}.json").write_text(json.dumps({"slots": slots}))
+
+    def send(self, channel, text, *rest):
+        if text in self.fail:
+            raise RuntimeError("Buffer said no")
+        self.sent.append(text)
+        return {"id": f"post-{len(self.sent)}"}
+
+    def run_on(self, day, **env):
+        self.sent, self.drawn = [], []
+        with mock.patch.dict(os.environ, {"RUN_DATE": day, **env}):
+            post_daily.cmd_render()
+            post_daily.cmd_publish()
+        return self.sent
+
+    def test_first_run_then_one_day_at_a_time(self):
+        self.assertEqual(self.run_on("2027-01-10"), [
+            "2027-01-10 base", "2027-01-10 carousel", "2027-01-11 base", "2027-01-11 carousel"])
+        self.assertEqual(self.run_on("2027-01-10"), [])
+        self.assertEqual(self.run_on("2027-01-11"), ["2027-01-12 base", "2027-01-12 carousel"])
+        self.assertEqual(self.drawn, ["2027-01-12"])
+
+    def test_switching_over_after_today_was_posted_the_old_way(self):
+        with mock.patch.object(post_daily, "DAYS_AHEAD", 0):
+            self.run_on("2027-01-10")
+        self.assertEqual(self.run_on("2027-01-10"), ["2027-01-11 base", "2027-01-11 carousel"])
+
+    def test_a_skipped_run_costs_no_day(self):
+        self.run_on("2027-01-10")
+        self.assertEqual(self.run_on("2027-01-12"), [
+            "2027-01-12 base", "2027-01-12 carousel", "2027-01-13 base", "2027-01-13 carousel"])
+
+    def test_a_failed_post_is_tried_again_without_redrawing(self):
+        self.fail = {"2027-01-11 carousel"}
+        with self.assertRaises(SystemExit):
+            self.run_on("2027-01-10")
+        self.fail = set()
+        self.assertEqual(self.run_on("2027-01-11")[0], "2027-01-11 carousel")
+        self.assertEqual(self.drawn, ["2027-01-12"])
+
+    def test_a_manual_date_posts_only_that_date(self):
+        self.assertEqual(self.run_on("2027-01-10", POST_DATE="2027-01-20"), ["2027-01-20 base", "2027-01-20 carousel"])
+
+
 class Carousel(unittest.TestCase):
     def slides(self, **extra):
         return len(ig_design.carousel({**ROWS[0], **extra}, DAY))

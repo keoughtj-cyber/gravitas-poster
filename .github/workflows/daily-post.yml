@@ -2,8 +2,8 @@ name: Daily post
 
 on:
   schedule:
-    # 09:17 UTC is about 5 a.m. Eastern. The post itself goes out at POST_TIME,
-    # so a late cron run does not change when people see it.
+    # 09:17 UTC is about 5 a.m. Eastern, but GitHub can start it many hours late. So each run
+    # lines up tomorrow's posts (DAYS_AHEAD), plus any of today's that are missing.
     - cron: "17 9 * * *"
   workflow_dispatch:
     inputs:
@@ -35,6 +35,8 @@ concurrency:
 env:
   POST_DATE: ${{ github.event.inputs.date }}
   REDO: ${{ github.event.inputs.redo }}
+  # A manual run posts only the date it was asked for.
+  DAYS_AHEAD: ${{ github.event_name == 'schedule' && '1' || '0' }}
   POST_TZ: ${{ vars.POST_TZ || 'America/New_York' }}
   POST_TIME: ${{ vars.POST_TIME || '07:00' }}
   LIBRARY_CSV_URL: ${{ vars.LIBRARY_CSV_URL }}
@@ -64,12 +66,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The latest commit, not the one from when the run was queued, so it knows what was already posted.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - run: pip install -r requirements.txt
+
+      - name: Note the day, in case the run crosses midnight
+        run: echo "RUN_DATE=${POST_DATE:-$(TZ=$POST_TZ date +%F)}" >> "$GITHUB_ENV"
 
       - name: Draw the card
         run: python post_daily.py render
@@ -79,8 +87,13 @@ jobs:
           git config user.name "gravitas-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add cards
-          git diff --cached --quiet || git commit -m "Card for ${POST_DATE:-$(TZ=$POST_TZ date +%F)}"
-          git push
+          git diff --cached --quiet || git commit -m "Cards from the $RUN_DATE run"
+          # The music job may have pushed in the meantime.
+          for try in 1 2 3 4 5; do
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 5
+          done
+          exit 1
 
       - name: Schedule on Buffer
         env:
@@ -89,7 +102,12 @@ jobs:
 
       - name: Save the result
         if: always()
+        # This record is what stops the next run from sending the same posts again, so a failed push must show.
         run: |
           git add posted || true
-          git diff --cached --quiet || git commit -m "Posted ${POST_DATE:-$(TZ=$POST_TZ date +%F)}"
-          git push || true
+          git diff --cached --quiet || git commit -m "Posts from the $RUN_DATE run"
+          for try in 1 2 3 4 5; do
+            git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep 5
+          done
+          exit 1
