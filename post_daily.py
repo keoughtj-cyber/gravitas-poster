@@ -47,7 +47,8 @@ BASE_SEED = int(os.environ.get("BASE_SEED", "0x6761766974617321"), 0)
 
 # The sheet tab that says which practice belongs to each date. The app reads the same tab.
 SCHEDULE_GID = os.environ.get("SCHEDULE_GID", "900010")
-# The noon and evening posts skip anything posted this many days back, or scheduled this many days ahead.
+# The noon and evening posts skip anything posted this many days back, or scheduled this many days ahead,
+# as long as the library has enough practices.
 REPEAT_DAYS = int(os.environ.get("REPEAT_DAYS", "60"))
 
 # Focus areas, used by the reel and the carousel.
@@ -251,20 +252,24 @@ def pick_base_by_rule(rows, day):
     return pool[step % len(pool)], idx
 
 
-def nearby_ids(day, schedule):
-    """Ids posted in the last REPEAT_DAYS days (from cards/) or scheduled for the next REPEAT_DAYS."""
-    ids = set()
+def nearby_uses(day, schedule):
+    """{id: days away} for everything posted in the last REPEAT_DAYS days (from cards/) or
+    scheduled for the next REPEAT_DAYS. The nearest use counts."""
+    near = {}
     for n in range(1, REPEAT_DAYS + 1):
-        ids.add(schedule.get(day + dt.timedelta(days=n), ""))
+        near.setdefault(schedule.get(day + dt.timedelta(days=n), ""), n)
         card = CARDS / f"{day - dt.timedelta(days=n)}.json"
         if card.exists():
-            ids |= {s["practice"].get("id", "") for s in json.loads(card.read_text())["slots"]}
-    return ids - {""}
+            for slot in json.loads(card.read_text())["slots"]:
+                near.setdefault(slot["practice"].get("id", ""), n)
+    return near
 
 
-def pick_area(rows, day, area, pillar, avoid=()):
-    """The old Base rule run inside one area, for the given pillar. Moves on to the next practice
-    in the shuffle while the pick is in avoid, unless every practice is."""
+def pick_area(rows, day, area, pillar, near=None):
+    """The old Base rule run inside one area, for the given pillar, moving on in the shuffle past
+    anything in near (see nearby_uses). When the pillar has nothing left, the area's other pillars
+    are tried, and then whichever of the area's practices was used longest from this day."""
+    near = near or {}
     idx = day_index(day)
     in_area = [r for r in rows if r.get("area", "").lower() == area.lower()]
     if not in_area:
@@ -273,13 +278,14 @@ def pick_area(rows, day, area, pillar, avoid=()):
     pool.sort(key=lambda r: r.get("id", ""))
     swift_shuffle(pool, SplitMix64(BASE_SEED ^ stable_hash(f"{pillar}|{area}")))
     turn = [pool[(idx // 3 + k) % len(pool)] for k in range(len(pool))]
-    return next((r for r in turn if r.get("id") not in avoid), turn[0])
+    turn += [r for r in in_area if r not in turn]
+    return next((r for r in turn if r.get("id") not in near), None) or max(turn, key=lambda r: near[r.get("id")])
 
 
 def day_slots(rows, day, schedule):
     """Every post for the day: the main Base post, then one per area."""
     base, idx, picked_by = pick_base(rows, day, schedule)
-    avoid = nearby_ids(day, schedule) | {base.get("id")}
+    near = {**nearby_uses(day, schedule), base.get("id"): 0}
     slots = [{"key": "base", "area": "", "offset_hours": 0, "practice": base, "picked_by": picked_by}]
     if STORY_POST:
         slots.append({"key": "story", "area": "", "offset_hours": 0, "practice": base, "story": True})
@@ -287,9 +293,9 @@ def day_slots(rows, day, schedule):
         # One focus area a day, rotating through AREA_ORDER.
         n = idx % len(AREA_ORDER) + 1
         area = AREA_ORDER[n - 1]
-        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], avoid)
+        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], near)
         if practice:
-            avoid.add(practice.get("id"))
+            near[practice.get("id")] = 0
             slots.append({"key": "reel", "area": area, "offset_hours": hours_after_post(REEL_TIME),
                           "practice": practice, "tall": True})
     if IG_DESIGN and CAROUSEL_POST and AREA_ORDER:
@@ -298,7 +304,7 @@ def day_slots(rows, day, schedule):
         order = [(idx + 2 + k) % len(AREA_ORDER) + 1 for k in range(len(AREA_ORDER))]
         n = next((m for m in order if AREA_ORDER[m - 1].lower() not in taken), order[0])
         area = AREA_ORDER[n - 1]
-        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], avoid)
+        practice = pick_area(rows, day, area, PILLARS[(idx + n) % len(PILLARS)], near)
         if practice:
             slots.append({"key": "carousel", "area": area, "offset_hours": hours_after_post(CAROUSEL_TIME),
                           "practice": practice})

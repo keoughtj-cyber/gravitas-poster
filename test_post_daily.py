@@ -60,9 +60,16 @@ class Repeats(unittest.TestCase):
         self.assertNotEqual(again["reel"], first["reel"])
         self.assertNotEqual(again["carousel"], first["carousel"])
 
-    def test_still_picks_when_everything_is_recent(self):
-        everything = {r["id"] for r in ROWS}
-        self.assertIsNotNone(post_daily.pick_area(ROWS, DAY, AREAS[0], "Respect", everything))
+    def test_other_pillars_before_a_repeat(self):
+        near = {r["id"]: 5 for r in ROWS if r["area"] == AREAS[0] and r["pillar"] == "Respect"}
+        pick = post_daily.pick_area(ROWS, DAY, AREAS[0], "Respect", near)
+        self.assertEqual(pick["area"], AREAS[0])
+        self.assertNotIn(pick["id"], near)
+
+    def test_furthest_use_when_everything_is_near(self):
+        near = {r["id"]: 3 for r in ROWS}
+        near["P-010"] = 40
+        self.assertEqual(post_daily.pick_area(ROWS, DAY, AREAS[0], "Respect", near)["id"], "P-010")
 
 
 class DayAhead(unittest.TestCase):
