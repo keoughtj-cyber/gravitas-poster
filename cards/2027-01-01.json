@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "day_index": 365,
+  "slots": [
+    {
+      "key": "base",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-299",
+        "practice": "Open a window and listen to the rain.",
+        "why": "Free music, and no ads.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset",
+        "concept": "Time in nature",
+        "source": ""
+      },
+      "picked_by": "schedule",
+      "image": "2027-01-01-6b6f75c2.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Open a window and listen to the rain.\n\nFree music, and no ads.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Open a window and listen to the rain.\n\nThat is it. Free music, and no ads.",
+        "facebook": "The practice: Open a window and listen to the rain.\n\nFree music, and no ads.",
+        "tiktok": "Open a window and listen to the rain. Free music, and no ads. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Open a window and listen to the rain.\n\nFree music, and no ads.",
+        "_default": "Open a window and listen to the rain.\n\nFree music, and no ads."
+      },
+      "ig_video": "2027-01-01-ig-f1b09008.mp4"
+    },
+    {
+      "key": "story",
+      "area": "",
+      "offset_hours": 0,
+      "practice": {
+        "id": "CAL-299",
+        "practice": "Open a window and listen to the rain.",
+        "why": "Free music, and no ads.",
+        "pillar": "Respect",
+        "area": "Calm and Mindset",
+        "concept": "Time in nature",
+        "source": ""
+      },
+      "story": true,
+      "image": "2027-01-01-story-f1b09008.jpg",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Open a window and listen to the rain.\n\nFree music, and no ads.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Open a window and listen to the rain.\n\nThat is it. Free music, and no ads.",
+        "facebook": "The practice: Open a window and listen to the rain.\n\nFree music, and no ads.",
+        "tiktok": "Open a window and listen to the rain. Free music, and no ads. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Open a window and listen to the rain.\n\nFree music, and no ads.",
+        "_default": "Open a window and listen to the rain.\n\nFree music, and no ads."
+      }
+    },
+    {
+      "key": "reel",
+      "area": "Habits and Discipline",
+      "offset_hours": 12.0,
+      "practice": {
+        "id": "HAB-137",
+        "practice": "Do one thing that moves your biggest goal forward.",
+        "why": "Steady steps beat bursts.",
+        "pillar": "Confidence",
+        "area": "Habits and Discipline",
+        "concept": "Plan and prioritize",
+        "source": ""
+      },
+      "tall": true,
+      "image": "2027-01-01-reel-c3d319f7.jpg",
+      "video": "2027-01-01-reel-c3d319f7.mp4",
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Do one thing that moves your biggest goal forward.\n\nSteady steps beat bursts.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD CONFIDENCE.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Do one thing that moves your biggest goal forward.\n\nThat is it. Steady steps beat bursts.",
+        "facebook": "The practice: Do one thing that moves your biggest goal forward.\n\nSteady steps beat bursts.",
+        "tiktok": "Do one thing that moves your biggest goal forward. Steady steps beat bursts. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Do one thing that moves your biggest goal forward.\n\nSteady steps beat bursts.",
+        "_default": "Do one thing that moves your biggest goal forward.\n\nSteady steps beat bursts."
+      }
+    },
+    {
+      "key": "carousel",
+      "area": "Career and Leadership",
+      "offset_hours": 5.0,
+      "practice": {
+        "id": "CAR-407",
+        "practice": "Group your meetings back to back and keep one half day open.",
+        "why": "Deep work dies in small gaps.",
+        "pillar": "Respect",
+        "area": "Career and Leadership",
+        "concept": "Deep work",
+        "source": "Newport 2016, Deep Work; Leroy 2009, attention residue"
+      },
+      "image": "2027-01-01-carousel-e5ed80e9.jpg",
+      "images": [
+        "2027-01-01-carousel-e5ed80e9.jpg",
+        "2027-01-01-carousel2-e5ed80e9.jpg",
+        "2027-01-01-carousel3-e5ed80e9.jpg"
+      ],
+      "captions": {
+        "linkedin": "Your Stone does not grow from big days. It grows from ordinary ones.\n\nThe practice for this one: Group your meetings back to back and keep one half day open.\n\nDeep work dies in small gaps.\n\nGRAVITAS gives men one clear practice each day and a 3D Stone that records every rep.",
+        "instagram": "BUILD RESPECT.\n\nChoose your focus with GRAVITAS. Coming Soon.\n\nFollow @gravitas_ccr for daily growth tips for men who want to be better.",
+        "threads": "Group your meetings back to back and keep one half day open.\n\nThat is it. Deep work dies in small gaps.",
+        "facebook": "The practice: Group your meetings back to back and keep one half day open.\n\nDeep work dies in small gaps.",
+        "tiktok": "Group your meetings back to back and keep one half day open. Deep work dies in small gaps. #gravitas #dailypractice #selfimprovement",
+        "bluesky": "Group your meetings back to back and keep one half day open.\n\nDeep work dies in small gaps.",
+        "_default": "Group your meetings back to back and keep one half day open.\n\nDeep work dies in small gaps."
+      }
+    }
+  ]
+}
